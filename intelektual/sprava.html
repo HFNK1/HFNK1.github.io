@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Slova">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="theme-color" content="#f4f6fb" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14182a" media="(prefers-color-scheme: dark)">
+<link rel="apple-touch-icon" id="touchIcon" href="data:image/png;base64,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">
+<title>Intelektuál – správa slov</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg:#f4f6fb; --card:#fff; --ink:#262e4a; --muted:#6b7491; --line:#e3e7f0;
+    --accent:#262e4a; --accentInk:#fff; --soft:#eef1f7; --ok:#1f8a4c; --okSoft:#e3f5ea;
+    --bad:#c8372d; --badSoft:#fbe7e5; --gold:#ffc42e;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg:#14182a; --card:#1e2338; --ink:#eef1fa; --muted:#9aa2bf; --line:#2c3350;
+      --accent:#ffc42e; --accentInk:#1b1f33; --soft:#272d47; --ok:#5fd394; --okSoft:#1d3a2b;
+      --bad:#ff7a6e; --badSoft:#3f2226;
+    }
+  }
+  * { box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
+  html, body { margin:0; background:var(--bg); color:var(--ink); }
+  body {
+    font-family:-apple-system, "SF Pro Rounded", system-ui, sans-serif;
+    padding:calc(env(safe-area-inset-top) + 18px) 18px calc(env(safe-area-inset-bottom) + 28px);
+    max-width:520px; margin:0 auto; min-height:100vh;
+  }
+  header { display:flex; align-items:center; gap:12px; margin-bottom:18px; }
+  header .logo { width:44px; height:44px; border-radius:12px; flex:none; }
+  header h1 { font-size:22px; margin:0; line-height:1.1; }
+  header p { margin:2px 0 0; color:var(--muted); font-size:14px; }
+  .card { background:var(--card); border-radius:22px; padding:18px; box-shadow:0 8px 28px rgba(20,24,42,.08); margin-bottom:16px; }
+  label.small { display:block; font-size:13px; font-weight:700; letter-spacing:.06em; color:var(--muted); text-transform:uppercase; margin-bottom:8px; }
+  input.word {
+    width:100%; font:inherit; font-size:30px; font-weight:800; letter-spacing:.04em; text-transform:uppercase;
+    padding:14px 16px; border-radius:16px; border:2px solid var(--line); background:var(--bg); color:var(--ink); outline:none;
+  }
+  input.word:focus { border-color:var(--accent); }
+  input.word.err { border-color:var(--bad); }
+  input.token { width:100%; font:inherit; font-size:16px; padding:14px; border-radius:14px; border:2px solid var(--line); background:var(--bg); color:var(--ink); outline:none; }
+  .hint { min-height:20px; font-size:14px; margin:8px 2px 0; color:var(--muted); }
+  .hint.err { color:var(--bad); }
+  button {
+    font:inherit; font-weight:800; font-size:18px; border:0; border-radius:999px; padding:16px; width:100%;
+    cursor:pointer; touch-action:manipulation;
+  }
+  button.primary { background:var(--accent); color:var(--accentInk); margin-top:12px; }
+  button.secondary { background:var(--soft); color:var(--ink); margin-top:10px; font-size:16px; padding:13px; }
+  button:disabled { opacity:.45; }
+  .row2 { display:flex; gap:10px; }
+  .row2 button { flex:1; }
+  .status { border-radius:16px; padding:12px 14px; font-size:15px; line-height:1.4; display:none; margin-bottom:16px; }
+  .status.show { display:block; }
+  .status.ok { background:var(--okSoft); color:var(--ok); }
+  .status.bad { background:var(--badSoft); color:var(--bad); }
+  .status.info { background:var(--soft); color:var(--ink); }
+  .status button { width:auto; padding:6px 14px; font-size:14px; margin:8px 0 0; background:var(--card); color:var(--ink); }
+  ul.words { list-style:none; margin:0; padding:0; }
+  ul.words li { display:flex; align-items:center; justify-content:space-between; gap:10px; padding:11px 2px; border-bottom:1px solid var(--line); }
+  ul.words li:last-child { border-bottom:0; }
+  ul.words .w { font-weight:800; font-size:18px; letter-spacing:.03em; }
+  ul.words .tag { font-size:12px; color:var(--muted); margin-left:8px; font-weight:600; letter-spacing:0; }
+  ul.words .tag.live { color:var(--ok); }
+  ul.words button.del { width:auto; padding:7px 13px; font-size:14px; background:var(--soft); color:var(--muted); margin:0; }
+  ul.words button.del.armed { background:var(--bad); color:#fff; }
+  .empty { color:var(--muted); font-size:15px; padding:6px 2px; }
+  details { color:var(--muted); font-size:14px; }
+  details summary { cursor:pointer; font-weight:700; padding:4px 0; }
+  details p { line-height:1.6; margin:8px 0 0; word-spacing:.15em; }
+  .foot { display:flex; justify-content:space-between; align-items:center; gap:10px; color:var(--muted); font-size:13px; padding:4px 4px 0; }
+  .foot a { color:var(--muted); }
+  ol.steps { padding-left:20px; margin:8px 0 14px; line-height:1.55; font-size:15px; }
+  ol.steps a { color:inherit; font-weight:700; }
+  .hidden { display:none !important; }
+  .spin { display:inline-block; width:14px; height:14px; border:2px solid currentColor; border-right-color:transparent; border-radius:50%; animation:sp .7s linear infinite; vertical-align:-2px; margin-right:6px; }
+  @keyframes sp { to { transform:rotate(360deg); } }
+</style>
+</head>
+<body>
+<header>
+  <img class="logo" alt="" id="logo">
+  <div>
+    <h1>Slova do Kopretiny</h1>
+    <p id="sub">Správa doplňkových slov</p>
+  </div>
+</header>
+
+<section id="setup" class="hidden">
+  <div class="card">
+    <label class="small">První spuštění</label>
+    <ol class="steps">
+      <li>Na GitHubu otevři <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">nový fine-grained token</a>.</li>
+      <li>Repository access: <b>Only select repositories</b> → <b>HFNK1.github.io</b>.</li>
+      <li>Permissions → Repository → <b>Contents: Read and write</b>. Nic dalšího.</li>
+      <li>Expiration klidně rok. Vygeneruj a zkopíruj.</li>
+    </ol>
+    <input id="tokenInput" class="token" type="password" placeholder="github_pat_…" autocomplete="off" autocapitalize="off" spellcheck="false">
+    <div id="tokenHint" class="hint">Token zůstane jen v tomhle zařízení.</div>
+    <button id="tokenSave" class="primary">Uložit a pokračovat</button>
+  </div>
+</section>
+
+<section id="main" class="hidden">
+  <div id="status" class="status"></div>
+
+  <div class="card">
+    <label class="small" for="word">Nové slovo</label>
+    <input id="word" class="word" type="text" inputmode="text" autocomplete="off" autocorrect="off" autocapitalize="characters" spellcheck="false" enterkeyhint="done" placeholder="KALHOTY" maxlength="200">
+    <div id="hint" class="hint">Platí pro všechny dny, kdy se dá v Kopretině složit.</div>
+    <button id="add" class="primary" disabled>Přidat</button>
+    <button id="paste" class="secondary hidden">Vložit z mailu</button>
+  </div>
+
+  <div class="card">
+    <label class="small">Na webu <span id="count"></span></label>
+    <ul id="list" class="words"></ul>
+    <div id="listEmpty" class="empty hidden">Zatím žádná slova.</div>
+  </div>
+
+  <div class="card">
+    <details>
+      <summary>Zabudováno přímo v aplikaci (<span id="bundledCount"></span>)</summary>
+      <p id="bundled"></p>
+    </details>
+  </div>
+
+  <div class="foot">
+    <span id="ver"></span>
+    <a href="#" id="logout">Odebrat token z tohoto zařízení</a>
+  </div>
+</section>
+
+<script>
+(() => {
+  const REPO = "HFNK1/HFNK1.github.io";
+  const PATH = "intelektual/obsah.json";
+  const BRANCH = "main";
+  const LIVE = "/intelektual/obsah.json";
+  const KEY = "kopretinaDoplnky";
+  const TOKEN_KEY = "sprava.token";
+  const AUTHOR = { name: "HefDev", email: "hefdev@icloud.com" };
+  const BUNDLED = [
+    "ŠATY","PRSA","KALHOTY","NŮŽKY","BRÝLE","DVEŘE","VRATA","KAMNA","HOUSLE","VARHANY",
+    "SÁNĚ","SÁŇKY","NOVINY","PRÁZDNINY","NAROZENINY","JMENINY","ZÁDA","ÚSTA","PLAVKY",
+    "TEPLÁKY","DŽÍNY","HODINY","JÁTRA","KLEŠTĚ","HRÁBĚ","JESLE","NOSÍTKA","VIDLE",
+    "KALHOTKY","TRENÝRKY","KRAŤASY","LEGÍNY","DĚJINY","DUDY","NECKY","SPODKY","PLÍCE",
+    "TĚSTOVINY","KROUPY","OTRUBY","PIŠKOTY","DROBNÉ","PENÍZE",
+    "TRICEPS","PŘÍŠTĚ","SEPTET","TERCET","STRIPTÉR","RESET"
+  ];
+  const LETTERS = /^[A-ZÁČĎÉĚÍŇÓŘŠŤÚŮÝŽ]+$/;
+
+  const Core = {
+    norm(s) {
+      return String(s).normalize("NFD").replace(/[̀-ͯ]/g, "").toUpperCase().trim();
+    },
+    clean(s) {
+      return String(s || "").replace(/\s+/g, "").toLocaleUpperCase("cs-CZ").normalize("NFC");
+    },
+    fromMail(text) {
+      const t = String(text || "");
+      const m = t.match(/chyb[ií]\s+slovo\s*:?\s*([A-Za-zÁČĎÉĚÍŇÓŘŠŤÚŮÝŽáčďéěíňóřšťúůýž]+)/i);
+      return m ? Core.clean(m[1]) : null;
+    },
+    problem(word, list) {
+      if (!word) return "Napiš slovo.";
+      if (!LETTERS.test(word)) return "Jen písmena, bez mezer, číslic a znaků.";
+      if (Core.norm(word).length < 4) return "Slovo musí mít aspoň 4 písmena.";
+      if (word.length > 20) return "Slovo je moc dlouhé.";
+      const n = Core.norm(word);
+      if (list.some(w => Core.norm(w) === n)) return "Tohle slovo už na webu je.";
+      if (BUNDLED.some(w => Core.norm(w) === n)) return "Tohle slovo už je přímo v aplikaci.";
+      return null;
+    },
+    b64ToText(b64) {
+      const bin = atob(String(b64).replace(/\s/g, ""));
+      const bytes = new Uint8Array(bin.length);
+      for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+      return new TextDecoder("utf-8", { fatal: true }).decode(bytes);
+    },
+    textToB64(text) {
+      const bytes = new TextEncoder().encode(text);
+      let bin = "";
+      for (let i = 0; i < bytes.length; i += 0x8000) bin += String.fromCharCode.apply(null, bytes.subarray(i, i + 0x8000));
+      return btoa(bin);
+    },
+    parse(text) {
+      let obj;
+      try { obj = JSON.parse(text); } catch (e) { throw new Error("Soubor na webu není platný JSON. Nic neměním."); }
+      if (!obj || typeof obj !== "object" || Array.isArray(obj)) throw new Error("Soubor na webu má nečekaný tvar. Nic neměním.");
+      const list = obj[KEY] === undefined ? [] : obj[KEY];
+      if (!Array.isArray(list) || list.some(w => typeof w !== "string")) throw new Error("Seznam slov na webu má nečekaný tvar. Nic neměním.");
+      return { obj, list };
+    },
+    splice(text, arrayJson) {
+      const m = /"kopretinaDoplnky"\s*:\s*\[/.exec(text);
+      if (!m) return null;
+      const start = m.index + m[0].length - 1;
+      let i = start + 1, inStr = false;
+      for (; i < text.length; i++) {
+        const c = text[i];
+        if (inStr) {
+          if (c === "\\") i++;
+          else if (c === '"') inStr = false;
+        } else if (c === '"') inStr = true;
+        else if (c === "[" || c === "{") return null;
+        else if (c === "]") break;
+      }
+      if (i >= text.length) return null;
+      return text.slice(0, start) + arrayJson + text.slice(i + 1);
+    },
+    build(text, change) {
+      const { obj, list } = Core.parse(text);
+      const nextList = change(list.slice());
+      if (!Array.isArray(nextList) || nextList.some(w => typeof w !== "string" || !LETTERS.test(w) || Core.norm(w).length < 4)) {
+        throw new Error("Kontrola neprošla: seznam by obsahoval neplatné slovo. Nic neměním.");
+      }
+      let out = Core.splice(text, JSON.stringify(nextList));
+      if (out === null) {
+        const next = {};
+        let placed = false;
+        for (const k of Object.keys(obj)) {
+          if (k === KEY) { next[k] = nextList; placed = true; } else { next[k] = obj[k]; }
+        }
+        if (!placed) next[KEY] = nextList;
+        out = JSON.stringify(next);
+        if (/\n$/.test(text)) out += "\n";
+      }
+      let back;
+      try { back = JSON.parse(out); } catch (e) { throw new Error("Kontrola neprošla: vznikl by neplatný soubor. Nic neměním."); }
+      const before = Object.keys(obj).filter(k => k !== KEY);
+      const after = Object.keys(back).filter(k => k !== KEY);
+      if (before.length !== after.length || before.some(k => !(k in back))) throw new Error("Kontrola neprošla: zmizela by část souboru. Nic neměním.");
+      for (const k of before) {
+        if (JSON.stringify(back[k]) !== JSON.stringify(obj[k])) throw new Error("Kontrola neprošla: změnila by se jiná hra (" + k + "). Nic neměním.");
+      }
+      if (JSON.stringify(back[KEY]) !== JSON.stringify(nextList)) throw new Error("Kontrola neprošla. Nic neměním.");
+      if (out.length < text.length * 0.9) throw new Error("Kontrola neprošla: soubor by se nečekaně zmenšil. Nic neměním.");
+      return { out, list: nextList };
+    }
+  };
+
+  if (typeof window === "undefined" || typeof document === "undefined") {
+    if (typeof module !== "undefined") module.exports = { Core, BUNDLED };
+    return;
+  }
+
+  const $ = id => document.getElementById(id);
+  const store = {
+    get() { try { return localStorage.getItem(TOKEN_KEY) || ""; } catch (e) { return memToken; } },
+    set(v) { memToken = v; try { localStorage.setItem(TOKEN_KEY, v); } catch (e) {} },
+    clear() { memToken = ""; try { localStorage.removeItem(TOKEN_KEY); } catch (e) {} }
+  };
+  let memToken = "";
+  let words = [];
+  let busy = false;
+  const live = new Map();
+  let statusTimer = null;
+
+  class HttpError extends Error { constructor(status, msg) { super(msg); this.status = status; } }
+
+  async function api(method, body) {
+    const url = "https://api.github.com/repos/" + REPO + "/contents/" + PATH + (method === "GET" ? "?ref=" + BRANCH : "");
+    let r;
+    try {
+      r = await fetch(url, {
+        method,
+        cache: "no-store",
+        headers: Object.assign({
+          "Authorization": "Bearer " + store.get(),
+          "Accept": "application/vnd.github+json",
+          "X-GitHub-Api-Version": "2022-11-28"
+        }, body ? { "Content-Type": "application/json" } : {}),
+        body: body ? JSON.stringify(body) : undefined
+      });
+    } catch (e) {
+      throw new HttpError(0, "Nepodařilo se spojit s GitHubem. Zkontroluj internet.");
+    }
+    if (r.ok) return r.json();
+    if (r.status === 401) throw new HttpError(401, "Token neplatí nebo vypršel. Vlož nový.");
+    if (r.status === 403 || r.status === 404) throw new HttpError(r.status, "Token nemá přístup k repozitáři HFNK1.github.io (potřebuje Contents: Read and write).");
+    if (r.status === 409 || r.status === 422) throw new HttpError(409, "Soubor se mezitím změnil.");
+    throw new HttpError(r.status, "GitHub odpověděl chybou " + r.status + ". Zkus to znovu.");
+  }
+
+  async function load() {
+    const j = await api("GET");
+    if (j.encoding !== "base64" || typeof j.content !== "string" || !j.content) throw new Error("GitHub vrátil soubor v nečekané podobě. Nic neměním.");
+    const text = Core.b64ToText(j.content);
+    const { list } = Core.parse(text);
+    return { text, sha: j.sha, list };
+  }
+
+  async function commit(change, message) {
+    for (let attempt = 0; attempt < 3; attempt++) {
+      const cur = await load();
+      const res = Core.build(cur.text, change);
+      if (JSON.stringify(res.list) === JSON.stringify(cur.list)) return cur.list;
+      try {
+        await api("PUT", {
+          message,
+          content: Core.textToB64(res.out),
+          sha: cur.sha,
+          branch: BRANCH,
+          committer: AUTHOR,
+          author: AUTHOR
+        });
+        return res.list;
+      } catch (e) {
+        if (e.status === 409 && attempt < 2) continue;
+        throw e;
+      }
+    }
+    throw new Error("Soubor se pořád mění. Zkus to za chvíli.");
+  }
+
+  function status(kind, html, actions, keep) {
+    const el = $("status");
+    clearTimeout(statusTimer);
+    el.className = "status show " + kind;
+    el.innerHTML = html;
+    (actions || []).forEach(a => {
+      const b = document.createElement("button");
+      b.textContent = a.label;
+      b.onclick = a.run;
+      el.appendChild(document.createTextNode(" "));
+      el.appendChild(b);
+    });
+    if (!keep) statusTimer = setTimeout(() => { el.className = "status"; }, 9000);
+  }
+
+  function esc(s) { return String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c])); }
+
+  function render() {
+    const ul = $("list");
+    ul.innerHTML = "";
+    $("count").textContent = "(" + words.length + ")";
+    $("listEmpty").classList.toggle("hidden", words.length > 0);
+    words.slice().reverse().forEach(w => {
+      const li = document.createElement("li");
+      const left = document.createElement("span");
+      left.innerHTML = '<span class="w">' + esc(w) + "</span>";
+      const st = live.get(w);
+      if (st) {
+        const t = document.createElement("span");
+        t.className = "tag" + (st === "live" ? " live" : "");
+        t.textContent = st === "live" ? "živě ✓" : "čeká na web…";
+        left.appendChild(t);
+      }
+      const del = document.createElement("button");
+      del.className = "del";
+      del.textContent = "Odebrat";
+      let armed = null;
+      del.onclick = () => {
+        if (busy) return;
+        if (!armed) {
+          del.classList.add("armed");
+          del.textContent = "Opravdu?";
+          armed = setTimeout(() => { del.classList.remove("armed"); del.textContent = "Odebrat"; armed = null; }, 3000);
+          return;
+        }
+        clearTimeout(armed);
+        remove(w);
+      };
+      li.appendChild(left);
+      li.appendChild(del);
+      ul.appendChild(li);
+    });
+  }
+
+  function validate() {
+    const word = Core.clean($("word").value);
+    const p = $("word").value.trim() ? Core.problem(word, words) : null;
+    $("word").classList.toggle("err", !!p);
+    $("hint").classList.toggle("err", !!p);
+    $("hint").textContent = p || "Platí pro všechny dny, kdy se dá v Kopretině složit.";
+    $("add").disabled = busy || !word || !!p;
+    return p ? null : word;
+  }
+
+  function setBusy(on, label) {
+    busy = on;
+    $("add").innerHTML = on ? '<span class="spin"></span>' + (label || "Ukládám…") : "Přidat";
+    validate();
+  }
+
+  function watchLive(word, present) {
+    live.set(word, "wait");
+    render();
+    const started = Date.now();
+    const tick = async () => {
+      if (Date.now() - started > 15 * 60 * 1000) { live.delete(word); render(); return; }
+      try {
+        const r = await fetch(LIVE + "?v=" + Date.now(), { cache: "no-store" });
+        if (r.ok) {
+          const d = await r.json();
+          const has = Array.isArray(d[KEY]) && d[KEY].some(w => Core.norm(w) === Core.norm(word));
+          if (has === present) {
+            if (present) { live.set(word, "live"); render(); status("ok", "<b>" + esc(word) + "</b> je živě na webu. Hráči ho dostanou při dalším otevření aplikace."); }
+            else { live.delete(word); status("ok", "<b>" + esc(word) + "</b> už na webu není."); }
+            return;
+          }
+        }
+      } catch (e) {}
+      setTimeout(tick, 10000);
+    };
+    setTimeout(tick, 8000);
+  }
+
+  function handle(e) {
+    if (e && e.status === 401) {
+      store.clear();
+      showSetup(e.message);
+      return;
+    }
+    status("bad", esc(e && e.message ? e.message : "Něco se nepovedlo. Nic se nezměnilo."), null, true);
+  }
+
+  async function add() {
+    const word = validate();
+    if (!word || busy) return;
+    setBusy(true);
+    try {
+      words = await commit(list => {
+        if (list.some(w => Core.norm(w) === Core.norm(word))) return list;
+        list.push(word);
+        return list;
+      }, "Kopretina: doplněno slovo " + word);
+      $("word").value = "";
+      setBusy(false);
+      render();
+      status("ok", "<b>" + esc(word) + "</b> uloženo. Na webu bude do pár minut.", [{ label: "Vrátit", run: () => remove(word) }]);
+      watchLive(word, true);
+      $("word").focus();
+    } catch (e) {
+      setBusy(false);
+      handle(e);
+    }
+  }
+
+  async function remove(word) {
+    if (busy) return;
+    setBusy(true, "Odebírám…");
+    try {
+      words = await commit(list => list.filter(w => Core.norm(w) !== Core.norm(word)), "Kopretina: odebráno slovo " + word);
+      setBusy(false);
+      live.delete(word);
+      render();
+      status("info", "<b>" + esc(word) + "</b> odebráno.");
+      watchLive(word, false);
+    } catch (e) {
+      setBusy(false);
+      handle(e);
+    }
+  }
+
+  function showSetup(msg) {
+    $("main").classList.add("hidden");
+    $("setup").classList.remove("hidden");
+    if (msg) { $("tokenHint").textContent = msg; $("tokenHint").classList.add("err"); }
+  }
+
+  async function start() {
+    $("setup").classList.add("hidden");
+    $("main").classList.remove("hidden");
+    $("sub").textContent = "Načítám…";
+    try {
+      const cur = await load();
+      words = cur.list;
+      $("sub").textContent = "Správa doplňkových slov";
+      render();
+      validate();
+    } catch (e) {
+      $("sub").textContent = "Správa doplňkových slov";
+      handle(e);
+    }
+  }
+
+  $("logo").src = $("touchIcon").href;
+  $("bundled").textContent = BUNDLED.join(", ");
+  $("bundledCount").textContent = BUNDLED.length;
+
+  $("word").addEventListener("input", () => {
+    const v = $("word").value;
+    if (/\s/.test(v.trim()) || v.length > 25) {
+      const w = Core.fromMail(v);
+      if (w) $("word").value = w;
+    }
+    validate();
+  });
+  $("word").addEventListener("keydown", e => { if (e.key === "Enter") { e.preventDefault(); add(); } });
+  $("add").addEventListener("click", add);
+
+  if (navigator.clipboard && navigator.clipboard.readText) {
+    $("paste").classList.remove("hidden");
+    $("paste").addEventListener("click", async () => {
+      try {
+        const t = await navigator.clipboard.readText();
+        const w = Core.fromMail(t) || Core.clean(t);
+        $("word").value = w;
+        validate();
+      } catch (e) {
+        status("info", "Schránku nejde přečíst. Vlož text do políčka podržením prstu.");
+      }
+    });
+  }
+
+  $("tokenSave").addEventListener("click", async () => {
+    const t = $("tokenInput").value.trim();
+    if (!t) return;
+    store.set(t);
+    $("tokenSave").disabled = true;
+    $("tokenHint").classList.remove("err");
+    $("tokenHint").textContent = "Ověřuju…";
+    try {
+      await load();
+      $("tokenInput").value = "";
+      $("tokenSave").disabled = false;
+      start();
+    } catch (e) {
+      store.clear();
+      $("tokenSave").disabled = false;
+      $("tokenHint").textContent = e.message;
+      $("tokenHint").classList.add("err");
+    }
+  });
+
+  $("logout").addEventListener("click", e => {
+    e.preventDefault();
+    store.clear();
+    words = [];
+    showSetup();
+  });
+
+  const pre = new URLSearchParams(location.search).get("slovo");
+  if (pre) $("word").value = Core.clean(pre);
+
+  if (store.get()) start(); else showSetup();
+})();
+</script>
+</body>
+</html>
