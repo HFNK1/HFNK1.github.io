@@ -199,6 +199,10 @@
       if (!Array.isArray(list) || list.some(w => typeof w !== "string")) throw new Error("Seznam slov na webu má nečekaný tvar. Nic neměním.");
       return { obj, list };
     },
+    token(raw) {
+      const m = String(raw || "").replace(/[​-‍⁠﻿\s]/g, "").match(/github_pat_[A-Za-z0-9_]{20,}|gh[pousr]_[A-Za-z0-9]{20,}/);
+      return m ? m[0] : null;
+    },
     splice(text, arrayJson) {
       const m = /"kopretinaDoplnky"\s*:\s*\[/.exec(text);
       if (!m) return null;
@@ -269,6 +273,7 @@
   async function api(method, body) {
     const url = "https://api.github.com/repos/" + REPO + "/contents/" + PATH + (method === "GET" ? "?ref=" + BRANCH : "");
     let r;
+    if (!/^[\x21-\x7e]+$/.test(store.get())) throw new HttpError(401, "Uložený token obsahuje neplatné znaky. Vlož ho znovu.");
     try {
       r = await fetch(url, {
         method,
@@ -513,8 +518,14 @@
   }
 
   $("tokenSave").addEventListener("click", async () => {
-    const t = $("tokenInput").value.trim();
-    if (!t) return;
+    const raw = $("tokenInput").value;
+    if (!raw.trim()) return;
+    const t = Core.token(raw);
+    if (!t) {
+      $("tokenHint").textContent = "Tohle nevypadá jako token. Má začínat github_pat_ a pokračovat písmeny a číslicemi. Zkus ho zkopírovat znovu.";
+      $("tokenHint").classList.add("err");
+      return;
+    }
     store.set(t);
     $("tokenSave").disabled = true;
     $("tokenHint").classList.remove("err");
