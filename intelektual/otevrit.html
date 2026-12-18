@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Intelektuál – každodenní hádanky</title>
+<meta property="og:title" content="Intelektuál – zahraj si se mnou">
+<meta property="og:description" content="Každý den nové české hádanky. Otevři výzvu v aplikaci Intelektuál.">
+<meta name="apple-itunes-app" content="app-id=6828835879">
+<style>
+  :root { color-scheme: light; }
+  body { margin:0; min-height:100vh; display:flex; align-items:center; justify-content:center;
+         font-family: -apple-system, "SF Pro Rounded", system-ui, sans-serif;
+         background: linear-gradient(160deg,#b8def9,#dbf2db); color:#262e4a; }
+  .card { background:#fff; border-radius:28px; padding:34px 28px; max-width:360px; width:86%;
+          text-align:center; box-shadow:0 18px 50px rgba(38,46,74,.14); }
+  h1 { font-size:28px; margin:0 0 6px; }
+  p { color:#5c6685; margin:0 0 22px; line-height:1.45; }
+  a.btn { display:block; padding:15px; border-radius:999px; font-weight:700; text-decoration:none; margin-top:10px; }
+  .primary { background:#262e4a; color:#fff; }
+  .secondary { background:#eef1f7; color:#262e4a; }
+</style>
+</head>
+<body>
+<div class="card">
+  <h1>Intelektuál</h1>
+  <p id="msg">Otevírám aplikaci…</p>
+  <a class="btn primary" id="open" href="intelektual://">Otevřít v aplikaci</a>
+  <a class="btn secondary" href="https://apps.apple.com/app/id6828835879">Stáhnout z App Store</a>
+</div>
+<script>
+  // Povolené jsou jen odkazy do aplikace (intelektual://…), nic jiného.
+  var raw = new URLSearchParams(location.search).get("odkaz") || "intelektual://";
+  var target = /^intelektual:\/\/[A-Za-z0-9\-._~%\/?=&+]*$/.test(raw) ? raw : "intelektual://";
+  document.getElementById("open").href = target;
+  if (/porazis/.test(target)) document.getElementById("msg").textContent = "Někdo tě vyzval! Porazíš ho?";
+  else if (/pritel/.test(target)) document.getElementById("msg").textContent = "Kamarád si tě chce přidat.";
+  else if (/zavod/.test(target)) document.getElementById("msg").textContent = "Kamarád tě zve na Závod ke hvězdám! Kód závodu: " + target.replace(/\D/g, "");
+  else if (/vyzva|challenge/.test(target)) document.getElementById("msg").textContent = "Pozvánka do výzvy.";
+  setTimeout(function(){ location.href = target; }, 300);
+  setTimeout(function(){ document.getElementById("msg").textContent += " Nemáš aplikaci? Stáhni si ji níž."; }, 1800);
+</script>
+</body>
+</html>
