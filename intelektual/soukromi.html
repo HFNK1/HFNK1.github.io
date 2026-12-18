@@ -18,39 +18,59 @@
 <main class="obal">
 <article class="text">
   <h1>Zásady ochrany osobních údajů</h1>
-  <p class="datum">Platné od 3. listopadu 2026 · aplikace Intelektuál pro iPhone a iPad</p>
+  <p class="datum">Platné od 18. prosince 2026 · aplikace Intelektuál pro iPhone a iPad</p>
 
-  <div class="box"><strong>Stručně:</strong> nemáme žádné účty ani servery, které by o tobě něco ukládaly. Tvůj postup ve hrách zůstává v telefonu. Reklamy v aplikaci zajišťuje Google AdMob, a to jen v rozsahu, se kterým souhlasíš. Žebříčky a odznaky běží přes Apple Game Center.</div>
+  <div class="box"><strong>Stručně:</strong> nevytváříme účty a nechceme po tobě jméno, e-mail ani telefon. Tvůj postup ve hrách zůstává v telefonu a ve tvém iCloudu. Pár anonymních údajů posíláme do služby Google Firebase (statistiky používání, „Jak hráli ostatní“ a slova, která sám pošleš ke schválení). Reklamy zajišťuje Google AdMob spolu s partnerskou sítí Unity Ads, a to jen v rozsahu, se kterým souhlasíš. Žebříčky, odznaky a hra s přáteli běží přes Apple Game Center.</div>
 
   <h2>Kdo údaje spravuje</h2>
   <p>Aplikaci Intelektuál vyvíjí a provozuje vývojář HefDev (dále „my“). S jakýmkoli dotazem k soukromí nám napiš na <a href="mailto:hefdev@icloud.com">hefdev@icloud.com</a>.</p>
 
   <h2>Co ukládá aplikace v telefonu</h2>
   <ul>
-    <li>Tvé statistiky, série, rozehrané hry, odemčené dny v archivu a nastavení (vzhled, připomínky).</li>
-    <li>Tyto údaje zůstávají jen v tvém zařízení. Neposíláme je nám ani nikomu dalšímu. Smazáním aplikace se smažou.</li>
-    <li>Připomínky jsou místní oznámení naplánovaná v telefonu. Nepoužíváme žádnou službu pro posílání oznámení.</li>
+    <li>Tvé statistiky, série, rozehrané hry, odemčené dny v archivu, odznaky a nastavení (vzhled, zvuky, připomínky).</li>
+    <li>Připomínky jsou místní oznámení naplánovaná v telefonu.</li>
+    <li>Smazáním aplikace se tyto údaje z telefonu smažou.</li>
+  </ul>
+
+  <h2>iCloud (Apple)</h2>
+  <p>Aplikace používá tvůj iCloud účet přes službu Apple CloudKit. My k obsahu tvého soukromého iCloudu nemáme přístup.</p>
+  <ul>
+    <li><strong>Záloha postupu:</strong> pokud je zapnutá, statistiky, série a nastavení se ukládají do tvého soukromého iCloudu, abys o ně nepřišel a měl je na všech zařízeních. Vypnout ji můžeš v nastavení aplikace.</li>
+    <li><strong>Profil a přátelé:</strong> pokud si vytvoříš profil, uloží se do veřejné části databáze aplikace tvoje přezdívka, avatar, úroveň, série, dnešní body a kód přítele, případně propojení s Game Center. Uvidí je jen hráči, kteří tě mají v přátelích nebo znají tvůj kód. Profil můžeš v aplikaci smazat.</li>
+    <li><strong>Výzvy:</strong> když založíš výzvu nebo do ní vstoupíš, sdílí se mezi jejími účastníky přezdívka a body z dnů, kdy výzva běží. Pozvánka do výzvy, kterou pošleš příteli, se do jejího konce uloží ve veřejné části databáze spolu s kódy vás obou a názvem výzvy.</li>
   </ul>
 
   <h2>Apple Game Center</h2>
-  <p>Pokud jsi přihlášený do Game Center, aplikace do něj posílá délku tvých sérií, rekordy a získané odznaky, aby se zobrazily v žebříčcích, i mezi přáteli. Game Center provozuje Apple podle svých <a href="https://www.apple.com/legal/privacy/">zásad ochrany soukromí</a>. Odhlásit se můžeš v Nastavení iPhonu › Game Center.</p>
+  <p>Pokud jsi přihlášený do Game Center, aplikace do něj posílá délku tvých sérií, rekordy a získané odznaky, aby se zobrazily v žebříčcích, i mezi přáteli. Přes Game Center běží také hra s přáteli (Závod ke hvězdám, mapový souboj): během hry se mezi hráči posílají odpovědi, přezdívka a vzhled rakety. Pozvat kamaráda můžeš i odkazem nebo pětimístným kódem závodu; kód slouží jen k propojení hráčů v Game Center. Game Center provozuje Apple podle svých <a href="https://www.apple.com/legal/privacy/">zásad ochrany soukromí</a>. Odhlásit se můžeš v Nastavení iPhonu › Game Center.</p>
 
-  <h2>Reklamy (Google AdMob)</h2>
-  <p>Aplikace je zdarma díky reklamám. Zobrazuje je služba Google AdMob (Google Ireland Limited). Ke zobrazení a měření reklam může AdMob zpracovávat:</p>
+  <h2>Google Firebase</h2>
+  <p>Část funkcí používá službu Google Firebase (Google Ireland Limited), servery v EU:</p>
+  <ul>
+    <li><strong>Statistiky používání (Firebase Analytics):</strong> anonymně zjišťujeme, které hry se hrají a dohrávají a jak často, abychom mohli aplikaci zlepšovat. Firebase k tomu používá náhodný identifikátor instalace a technické údaje o zařízení (model, verze systému, země odvozená z IP adresy). Reklamní identifikátor (IDFA) Analytics nepoužívá a údaje nespojujeme s tvým jménem.</li>
+    <li><strong>„Jak hráli ostatní“:</strong> po dohrání denní hry odešleme tvůj výsledek (například počet pokusů) spolu s náhodně vygenerovaným identifikátorem zařízení, aby se každé zařízení započítalo jen jednou. Výsledky se ukládají jen jako souhrnná čísla za den a nikdo je nevidí spojené s tebou.</li>
+    <li><strong>Návrhy slov („Chybí tu slovo?“ v Kopretině):</strong> když nám pošleš slovo, uložíme samotné slovo, číslo hádanky, verzi aplikace a čas odeslání. Nic, co by tě identifikovalo. O novém návrhu nás upozorní služba ntfy (ntfy.sh), které předáme jen slovo a číslo hádanky.</li>
+  </ul>
+  <p>Více v <a href="https://firebase.google.com/support/privacy">zásadách Firebase</a>.</p>
+
+  <h2>Reklamy (Google AdMob a Unity Ads)</h2>
+  <p>Aplikace je zdarma díky reklamám. Zobrazuje je služba Google AdMob (Google Ireland Limited). O zobrazení některých reklam se přes AdMob může ucházet i partnerská síť Unity Ads (Unity Technologies). Ke zobrazení a měření reklam mohou tyto služby zpracovávat:</p>
   <ul>
     <li>reklamní identifikátor zařízení (IDFA), jen pokud to povolíš v systémovém dotazu „Povolit sledování“,</li>
     <li>IP adresu, přibližnou polohu odvozenou z ní, typ zařízení a verzi systému,</li>
     <li>údaje o zobrazení reklam a klepnutí na ně.</li>
   </ul>
-  <p>Při prvním spuštění se tě v EU zeptáme na souhlas podle GDPR (formulář Google). Bez souhlasu se zobrazují jen neosobní reklamy. Souhlas můžeš kdykoli změnit v aplikaci: ozubené kolečko › Nastavení soukromí a reklam. Sledování můžeš zakázat i v Nastavení iPhonu › Soukromí a zabezpečení › Sledování. Podrobnosti najdeš v <a href="https://policies.google.com/technologies/partner-sites">informacích Google o používání dat</a>.</p>
+  <p>Při prvním spuštění se tě v EU zeptáme na souhlas podle GDPR (formulář Google). Bez souhlasu se zobrazují jen neosobní reklamy. Souhlas můžeš kdykoli změnit v aplikaci: ozubené kolečko › Nastavení soukromí a reklam. Sledování můžeš zakázat i v Nastavení iPhonu › Soukromí a zabezpečení › Sledování. Podrobnosti najdeš v <a href="https://policies.google.com/technologies/partner-sites">informacích Google o používání dat</a> a v <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">zásadách Unity</a>.</p>
 
   <h2>Reklamy s odměnou</h2>
-  <p>Když se rozhodneš odemknout den v archivu, přehraje se krátká reklama od AdMob. Platí pro ni totéž co výše. Odemčený den se uloží jen ve tvém telefonu.</p>
+  <p>Když se rozhodneš odemknout den v archivu, přehraje se krátká reklama. Platí pro ni totéž co výše. Odemčený den se uloží v tvém telefonu (a v záloze v iCloudu).</p>
+
+  <h2>Kontrola aktualizací</h2>
+  <p>Aplikace se občas zeptá veřejné služby App Store, jestli je k dispozici novější verze. Neposílá při tom nic o tobě.</p>
 
   <h2>Co neděláme</h2>
   <ul>
     <li>Nevytváříme účty a nesbíráme jméno, e-mail ani telefon.</li>
-    <li>Nepoužíváme vlastní analytiku ani sledování napříč aplikacemi mimo to, co je popsané u reklam.</li>
+    <li>Nesledujeme tě napříč aplikacemi mimo to, co je popsané u reklam.</li>
     <li>Neprodáváme žádné údaje.</li>
   </ul>
 
@@ -58,13 +78,13 @@
   <p>Aplikace je vhodná pro všechny věkové kategorie, ale není určena přednostně dětem mladším 13 let. Vědomě od dětí nesbíráme osobní údaje.</p>
 
   <h2>Tvá práva</h2>
-  <p>Podle GDPR máš právo na přístup k údajům, jejich opravu, výmaz, omezení zpracování, námitku a odvolání souhlasu. Protože tvé herní údaje neukládáme, nejjednodušší cestou je smazat aplikaci. U údajů zpracovávaných Googlem a Applem se můžeš obrátit přímo na ně. Máš také právo podat stížnost u Úřadu pro ochranu osobních údajů (<a href="https://uoou.gov.cz">uoou.gov.cz</a>).</p>
+  <p>Podle GDPR máš právo na přístup k údajům, jejich opravu, výmaz, omezení zpracování, námitku a odvolání souhlasu. Profil můžeš smazat přímo v aplikaci a zálohu v iCloudu v Nastavení iPhonu › tvé jméno › iCloud. Anonymní údaje ve Firebase s tebou spojit neumíme; když nám napíšeš, poradíme ti. U údajů zpracovávaných Googlem, Unity a Applem se můžeš obrátit přímo na ně. Máš také právo podat stížnost u Úřadu pro ochranu osobních údajů (<a href="https://uoou.gov.cz">uoou.gov.cz</a>).</p>
 
   <h2>Změny</h2>
   <p>Pokud tyto zásady změníme, aktualizujeme datum nahoře a novou verzi zveřejníme na této stránce.</p>
 
   <h2 lang="en">Summary in English</h2>
-  <p lang="en">Intelektuál has no accounts or servers. Your game progress stays on your device. Ads are served by Google AdMob, which may process your advertising identifier (only with your App Tracking Transparency permission), IP address and device data. Personalised ads are shown only with your GDPR consent. Game Center scores are handled by Apple. Contact: <a href="mailto:hefdev@icloud.com">hefdev@icloud.com</a>.</p>
+  <p lang="en">Intelektuál has no accounts and does not ask for your name, e-mail or phone. Game progress stays on your device and, if enabled, in your private iCloud. If you create a profile or join a challenge, your nickname, avatar and scores are shared with your friends via Apple CloudKit. We use Google Firebase for anonymous usage statistics, for the anonymous daily “How others played” results (with a random device identifier) and to store words you submit for approval; new submissions are relayed to us via ntfy.sh (word and puzzle number only). Ads are served by Google AdMob, with Unity Ads as a mediation partner; they may process your advertising identifier (only with your App Tracking Transparency permission), IP address and device data. Personalised ads are shown only with your GDPR consent. Game Center handles leaderboards and multiplayer. Contact: <a href="mailto:hefdev@icloud.com">hefdev@icloud.com</a>.</p>
 </article>
 </main>
 <footer><div class="obal"><span>Intelektuál · HefDev 2026</span><span><a href="./">Hry</a> · <a href="podpora.html">Podpora</a></span></div></footer>
