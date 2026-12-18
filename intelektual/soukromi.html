@@ -4,20 +4,32 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Zásady ochrany osobních údajů – Intelektuál</title>
-<link rel="icon" href="img/ikona.jpg">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;600;800;900&display=swap">
+<meta name="description" content="Jak aplikace Intelektuál zachází s osobními údaji.">
+<meta name="theme-color" content="#142647">
+<meta name="apple-itunes-app" content="app-id=6828835879">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Zásady ochrany osobních údajů – Intelektuál">
+<meta property="og:description" content="Jak aplikace Intelektuál zachází s osobními údaji.">
+<meta property="og:image" content="https://hfnk1.github.io/intelektual/ikona.jpg">
+<meta property="og:url" content="https://hfnk1.github.io/intelektual/soukromi.html">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="ikona.jpg">
+<link rel="apple-touch-icon" href="ikona.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&display=swap">
 <link rel="stylesheet" href="styl.css">
 </head>
-<body>
-<header class="lista">
+<body><header class="lista">
   <div class="obal">
-    <a class="znacka" href="./"><img src="img/ikona.jpg" alt="">Intelektuál</a>
-    <nav class="menu"><a href="./">Hry</a><a href="podpora.html">Podpora</a><a href="soukromi.html" aria-current="page">Soukromí</a></nav>
+    <a class="znacka" href="./"><img src="ikona.jpg" alt="" width="36" height="36">Intelektuál</a>
+    <nav class="menu" id="menu" aria-label="Hlavní menu"><a href="./#hry">Hry</a><a href="./#zavod">Závod</a><a href="./#pratele">S přáteli</a><a href="podpora.html">Podpora</a><a class="stahnout" href="https://apps.apple.com/cz/app/id6828835879">Stáhnout</a></nav>
+    <button class="menu-tlacitko" aria-label="Menu" aria-expanded="false" aria-controls="menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
   </div>
 </header>
-<main class="obal">
-<article class="text">
-  <h1>Zásady ochrany osobních údajů</h1>
+<main>
+<div class="hrdina-mala"><div class="hvezdy"></div><div class="obal"><h1>Ochrana soukromí</h1><p>Zásady ochrany osobních údajů aplikace Intelektuál pro iPhone a iPad.</p></div></div>
+<div class="obal"><article class="text">
   <p class="datum">Platné od 18. prosince 2026 · aplikace Intelektuál pro iPhone a iPad</p>
 
   <div class="box"><strong>Stručně:</strong> nevytváříme účty a nechceme po tobě jméno, e-mail ani telefon. Tvůj postup ve hrách zůstává v telefonu a ve tvém iCloudu. Pár anonymních údajů posíláme do služby Google Firebase (statistiky používání, „Jak hráli ostatní“ a slova, která sám pošleš ke schválení). Reklamy zajišťuje Google AdMob spolu s partnerskou sítí Unity Ads, a to jen v rozsahu, se kterým souhlasíš. Žebříčky, odznaky a hra s přáteli běží přes Apple Game Center.</div>
@@ -85,8 +97,25 @@
 
   <h2 lang="en">Summary in English</h2>
   <p lang="en">Intelektuál has no accounts and does not ask for your name, e-mail or phone. Game progress stays on your device and, if enabled, in your private iCloud. If you create a profile or join a challenge, your nickname, avatar and scores are shared with your friends via Apple CloudKit. We use Google Firebase for anonymous usage statistics, for the anonymous daily “How others played” results (with a random device identifier) and to store words you submit for approval; new submissions are relayed to us via ntfy.sh (word and puzzle number only). Ads are served by Google AdMob, with Unity Ads as a mediation partner; they may process your advertising identifier (only with your App Tracking Transparency permission), IP address and device data. Personalised ads are shown only with your GDPR consent. Game Center handles leaderboards and multiplayer. Contact: <a href="mailto:hefdev@icloud.com">hefdev@icloud.com</a>.</p>
-</article>
+</article></div>
 </main>
-<footer><div class="obal"><span>Intelektuál · HefDev 2026</span><span><a href="./">Hry</a> · <a href="podpora.html">Podpora</a></span></div></footer>
+<footer>
+  <div class="obal">
+    <div>
+      <a class="znacka" href="./"><img src="ikona.jpg" alt="" width="36" height="36">Intelektuál</a>
+      <p>Sedm chytrých českých her na každý den. Pro iPhone a iPad, zdarma.</p>
+    </div>
+    <div>
+      <h4>Aplikace</h4>
+      <a href="./#hry">Hry</a><a href="./#zavod">Závod ke hvězdám</a><a href="./#pratele">S přáteli</a><a href="https://apps.apple.com/cz/app/id6828835879">App Store</a>
+    </div>
+    <div>
+      <h4>Informace</h4>
+      <a href="podpora.html">Podpora a časté otázky</a><a href="soukromi.html">Ochrana soukromí</a><a href="zdroje.html">Zdroje dat a licence</a><a href="mailto:hefdev@icloud.com">hefdev@icloud.com</a>
+    </div>
+  </div>
+  <div class="spodek"><div class="obal"><span>Intelektuál · HefDev 2026</span><span>Vyrobeno v Česku</span></div></div>
+</footer>
+<script src="app.js" defer></script>
 </body>
 </html>

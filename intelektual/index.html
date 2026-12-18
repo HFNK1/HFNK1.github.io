@@ -4,91 +4,167 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Intelektuál – české hádanky na každý den</title>
-<meta name="description" content="Sedm chytrých her v češtině: Čtveřice, Pětka, Kopretina, Vlákna, Odhal slovo, Víc nebo míň a Kde leží? Každý den nové hádanky pro iPhone a iPad.">
-<link rel="icon" href="img/ikona.jpg">
-<link rel="apple-touch-icon" href="img/ikona.jpg">
+<meta name="description" content="Sedm chytrých her v češtině: Čtveřice, Pětka, Kopretina, Vlákna, Odhad dne, Víc nebo míň a Kde leží? Každý den nové hádanky, závod s přáteli a výzvy. Zdarma pro iPhone a iPad.">
+<meta name="theme-color" content="#142647">
+<meta name="apple-itunes-app" content="app-id=6828835879">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Intelektuál – české hádanky na každý den">
+<meta property="og:description" content="Sedm chytrých her v češtině: Čtveřice, Pětka, Kopretina, Vlákna, Odhad dne, Víc nebo míň a Kde leží? Každý den nové hádanky, závod s přáteli a výzvy. Zdarma pro iPhone a iPad.">
+<meta property="og:image" content="https://hfnk1.github.io/intelektual/ikona.jpg">
+<meta property="og:url" content="https://hfnk1.github.io/intelektual/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="ikona.jpg">
+<link rel="apple-touch-icon" href="ikona.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;600;800;900&display=swap">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&display=swap">
 <link rel="stylesheet" href="styl.css">
 </head>
-<body>
-<header class="lista">
+<body><header class="lista">
   <div class="obal">
-    <a class="znacka" href="./"><img src="img/ikona.jpg" alt="">Intelektuál</a>
-    <nav class="menu"><a href="./" aria-current="page">Hry</a><a href="podpora.html">Podpora</a><a href="soukromi.html">Soukromí</a></nav>
+    <a class="znacka" href="./"><img src="ikona.jpg" alt="" width="36" height="36">Intelektuál</a>
+    <nav class="menu" id="menu" aria-label="Hlavní menu"><a href="./#hry">Hry</a><a href="./#zavod">Závod</a><a href="./#pratele">S přáteli</a><a href="podpora.html">Podpora</a><a class="stahnout" href="https://apps.apple.com/cz/app/id6828835879">Stáhnout</a></nav>
+    <button class="menu-tlacitko" aria-label="Menu" aria-expanded="false" aria-controls="menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
   </div>
 </header>
-
+<main>
 <div class="hrdina">
+  <div class="hvezdy"></div>
+  <div class="dlazdice" aria-hidden="true"><span style="left:2.5%;top:30%;--c:#FFCF69;--s:30px;--d:13s;--z:-.5s;--r0:-10deg;--r1:8deg"></span><span style="left:7%;top:64%;--c:#7BD387;--s:22px;--d:16s;--z:-3s;--r0:6deg;--r1:-12deg"></span><span style="left:44%;top:82%;--c:#70C6F7;--s:26px;--d:15s;--z:-6s;--r0:-6deg;--r1:10deg"></span><span style="left:52%;top:10%;--c:#C49CFC;--s:18px;--d:12s;--z:-2s;--r0:12deg;--r1:-6deg"></span><span style="left:88%;top:74%;--c:#FFCF69;--s:20px;--d:17s;--z:-8s;--r0:-4deg;--r1:14deg"></span><span style="left:94%;top:20%;--c:#7BD387;--s:16px;--d:14s;--z:-5s;--r0:8deg;--r1:-8deg"></span></div>
   <div class="obal">
     <div>
-      <img class="ikona-velka" src="img/ikona.jpg" alt="Ikona aplikace Intelektuál: brýle s barevnými dlaždicemi a žárovka">
-      <h1>Klidné hádanky na každý den</h1>
-      <p class="uvod">Sedm chytrých her v češtině. Každé ráno nové, na pár minut, s přesmyčkami a záludnými návnadami.</p>
-      <span class="tlacitko">Brzy v App Storu <small>· iPhone a iPad · zdarma</small></span>
-    </div>
-    <div class="ukazka" aria-label="Ukázka hry Čtveřice">
-      <div class="u-hlava">Čtveřice</div>
-      <div class="u-vyreseno"><b>KOČIČÍ …</b><span>ZLATO, STŘÍBRO, OKO, HLAVA</span></div>
-      <div class="u-mrizka">
-        <span>HURIKÁN</span><span class="v">PÁV</span><span>MNOHA</span><span>ÚNOS</span>
-        <span class="v">KOSTKA</span><span>SUCHO</span><span class="v">MOTÝL</span><span>ZORNICE</span>
-        <span>STYL</span><span>DUHOVKA</span><span>SÍTNICE</span><span class="v">ČOČKA</span>
+      <span class="stitek-novinka"><i>Nové</i> Pozvi přátele do závodu odkazem</span>
+      <h1>Sedm chytrých her.<br><em>Každý den nové.</em></h1>
+      <p class="uvod">České slovní a vědomostní hádanky na pár minut denně. Hraj sám, s přáteli, nebo závoď o hvězdy.</p>
+      <div class="akce"><a class="app-store" href="https://apps.apple.com/cz/app/id6828835879"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.37 12.6c-.02-2.33 1.9-3.45 1.99-3.5-1.08-1.59-2.77-1.8-3.37-1.83-1.43-.15-2.8.84-3.53.84-.73 0-1.85-.82-3.04-.8-1.56.02-3 .91-3.81 2.31-1.62 2.82-.41 7 1.17 9.29.77 1.12 1.69 2.38 2.89 2.33 1.16-.05 1.6-.75 3-.75s1.8.75 3.03.73c1.25-.02 2.04-1.14 2.81-2.27.88-1.3 1.25-2.56 1.27-2.62-.03-.01-2.42-.93-2.44-3.7ZM14.06 5.75c.64-.78 1.07-1.85.95-2.92-.92.04-2.03.61-2.69 1.39-.59.68-1.1 1.77-.97 2.82 1.03.08 2.07-.52 2.71-1.29Z"/></svg><span><small>Stáhnout zdarma v</small><b>App Storu</b></span></a><a class="druhe" href="#ukazka">Zahrát si ukázku <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a></div>
+      <div class="drobne">
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg>Zdarma, bez účtu</span>
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg>iPhone a iPad</span>
+        <span class="odpocet">Nové hádanky za <b data-odpocet>--:--:--</b></span>
       </div>
-      <div class="u-zprava">Jedno slovo chybí.</div>
+    </div>
+    <div class="telefon" aria-label="Ukázka domovské obrazovky aplikace">
+      <div class="obrazovka">
+        <div class="scena"><svg viewBox="0 0 320 70" preserveAspectRatio="none"><path d="M0 40 Q60 10 120 34 T240 28 T320 30 V70 H0Z" fill="#BFE29A"/><path d="M0 52 Q80 30 160 50 T320 46 V70 H0Z" fill="#9ED17A"/><g fill="#fff"><circle cx="40" cy="56" r="2.2"/><circle cx="96" cy="60" r="2"/><circle cx="210" cy="58" r="2.2"/><circle cx="268" cy="62" r="2"/></g><g fill="#F9DC82"><circle cx="40" cy="56" r=".9"/><circle cx="96" cy="60" r=".8"/><circle cx="210" cy="58" r=".9"/><circle cx="268" cy="62" r=".8"/></g></svg></div>
+        <div class="o-hlava"><div><small data-datum>Dnes</small><b>Dnešní hry</b></div><span class="serie"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3c1 3 4 4.5 4 8.5a4 4 0 0 1-8 0c0-1.6.6-2.6 1.4-3.5.2 1.4 1 2 1.6 2C11 7.5 11 5 12 3z" fill="currentColor" stroke="none"/></svg>12</span></div>
+        <div class="o-postup"><span data-postup>0 ze 7</span><span class="pruh"><i data-pruh></i></span></div>
+        <div class="o-karta" data-i="0"><span class="t" style="background:#F7C2AE;--papir-glyf:#F7C2AE"><svg class="glyf" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7.5" height="7.5" rx="2" stroke="currentColor" stroke-width="1.9"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="2" stroke="currentColor" stroke-width="1.9"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="2" stroke="currentColor" stroke-width="1.9"/><rect x="-3.75" y="-3.75" width="7.5" height="7.5" rx="2" fill="currentColor" stroke="currentColor" stroke-width="1.9" transform="translate(17.25 5.75) rotate(12)"/></svg></span><div><b>Čtveřice</b><small>Rozděl 16 slov do čtyř skupin</small></div><span class="stav"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span></div><div class="o-karta" data-i="1"><span class="t" style="background:#B5D4F6;--papir-glyf:#B5D4F6"><svg class="glyf" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="1.6" y="1.6" width="3.6" height="3.6" rx="0.9" fill="currentColor" fill-opacity="1"/><rect x="5.9" y="1.6" width="3.6" height="3.6" rx="0.9" fill="currentColor" fill-opacity="1"/><rect x="10.2" y="1.6" width="3.6" height="3.6" rx="0.9" fill="currentColor" fill-opacity="1"/><rect x="14.5" y="1.6" width="3.6" height="3.6" rx="0.9" fill="currentColor" fill-opacity="1"/><rect x="18.8" y="1.6" width="3.6" height="3.6" rx="0.9" fill="currentColor" fill-opacity="1"/><rect x="1.6" y="5.9" width="3.6" height="3.6" rx="0.9" fill="currentColor" fill-opacity="0.35"/><rect x="5.9" y="5.9" width="3.6" height="3.6" rx="0.9" fill="currentColor" fill-opacity="0.35"/><rect x="10.2" y="5.9" width="3.6" height="3.6" rx="0.9" fill="currentColor" fill-opacity="0.35"/><rect x="14.5" y="5.9" width="3.6" height="3.6" rx="0.9" fill="currentColor" fill-opacity="0.35"/><rect x="18.8" y="5.9" width="3.6" height="3.6" rx="0.9" fill="currentColor" fill-opacity="0.35"/><rect x="1.6" y="10.2" width="3.6" height="3.6" rx="0.9" fill="currentColor" fill-opacity="0.35"/><rect x="5.9" y="10.2" width="3.6" height="3.6" rx="0.9" fill="currentColor" fill-opacity="0.35"/><rect x="10.2" y="10.2" width="3.6" height="3.6" rx="0.9" fill="currentColor" fill-opacity="0.35"/><rect x="14.5" y="10.2" width="3.6" height="3.6" rx="0.9" fill="currentColor" fill-opacity="0.35"/><rect x="18.8" y="10.2" width="3.6" height="3.6" rx="0.9" fill="currentColor" fill-opacity="0.35"/><rect x="1.6" y="14.5" width="3.6" height="3.6" rx="0.9" fill="currentColor" fill-opacity="0.35"/><rect x="5.9" y="14.5" width="3.6" height="3.6" rx="0.9" fill="currentColor" fill-opacity="0.35"/><rect x="10.2" y="14.5" width="3.6" height="3.6" rx="0.9" fill="currentColor" fill-opacity="0.35"/><rect x="14.5" y="14.5" width="3.6" height="3.6" rx="0.9" fill="currentColor" fill-opacity="0.35"/><rect x="18.8" y="14.5" width="3.6" height="3.6" rx="0.9" fill="currentColor" fill-opacity="0.35"/><rect x="1.6" y="18.8" width="3.6" height="3.6" rx="0.9" fill="currentColor" fill-opacity="0.35"/><rect x="5.9" y="18.8" width="3.6" height="3.6" rx="0.9" fill="currentColor" fill-opacity="0.35"/><rect x="10.2" y="18.8" width="3.6" height="3.6" rx="0.9" fill="currentColor" fill-opacity="0.35"/><rect x="14.5" y="18.8" width="3.6" height="3.6" rx="0.9" fill="currentColor" fill-opacity="0.35"/><rect x="18.8" y="18.8" width="3.6" height="3.6" rx="0.9" fill="currentColor" fill-opacity="0.35"/></svg></span><div><b>Pětka</b><small>Slovo o pěti písmenech na šest pokusů</small></div><span class="stav"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span></div><div class="o-karta" data-i="2"><span class="t" style="background:#F9DC82;--papir-glyf:#F9DC82"><svg class="glyf" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="0" cy="-6.8" rx="2.6" ry="3.6" stroke="currentColor" stroke-width="1.7" transform="translate(12 12) rotate(0)"/><ellipse cx="0" cy="-6.8" rx="2.6" ry="3.6" stroke="currentColor" stroke-width="1.7" transform="translate(12 12) rotate(60)"/><ellipse cx="0" cy="-6.8" rx="2.6" ry="3.6" stroke="currentColor" stroke-width="1.7" transform="translate(12 12) rotate(120)"/><ellipse cx="0" cy="-6.8" rx="2.6" ry="3.6" stroke="currentColor" stroke-width="1.7" transform="translate(12 12) rotate(180)"/><ellipse cx="0" cy="-6.8" rx="2.6" ry="3.6" stroke="currentColor" stroke-width="1.7" transform="translate(12 12) rotate(240)"/><ellipse cx="0" cy="-6.8" rx="2.6" ry="3.6" stroke="currentColor" stroke-width="1.7" transform="translate(12 12) rotate(300)"/><circle cx="12" cy="12" r="3.1" fill="currentColor"/></svg></span><div><b>Kopretina</b><small>Co nejvíc slov z písmen na květu</small></div><span class="stav"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span></div><div class="o-karta" data-i="3"><span class="t" style="background:#CBB6F4;--papir-glyf:#CBB6F4"><svg class="glyf" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke-linecap="round" stroke-linejoin="round"><polyline points="5,19 5,5 12,5 12,19 19,19 19,5" stroke="currentColor" stroke-width="2.2"/><circle cx="5" cy="5" r="2" fill="currentColor"/><circle cx="12" cy="5" r="2" fill="currentColor"/><circle cx="19" cy="5" r="2" fill="currentColor"/><circle cx="5" cy="12" r="2" fill="currentColor"/><circle cx="12" cy="12" r="2" fill="currentColor"/><circle cx="19" cy="12" r="2" fill="currentColor"/><circle cx="5" cy="19" r="2" fill="currentColor"/><circle cx="12" cy="19" r="2" fill="currentColor"/><circle cx="19" cy="19" r="2" fill="currentColor"/></svg></span><div><b>Vlákna</b><small>Najdi slova na téma v mřížce</small></div><span class="stav"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span></div><div class="o-karta" data-i="4"><span class="t" style="background:#A3E2CF;--papir-glyf:#A3E2CF"><svg class="glyf" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17 A9 9 0 0 1 21 17" stroke="currentColor" stroke-width="2"/><line x1="12" y1="17" x2="16.2" y2="11.6" stroke="currentColor" stroke-width="2.5"/><circle cx="12" cy="17" r="2.1" fill="currentColor"/></svg></span><div><b>Odhad dne</b><small>Tři otázky, jedno číslo, co nejblíž</small></div><span class="stav"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span></div><div class="o-karta" data-i="5"><span class="t" style="background:#F5B3D0;--papir-glyf:#F5B3D0"><svg class="glyf" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke-linecap="round" stroke-linejoin="round"><line x1="7.5" y1="20" x2="7.5" y2="4" stroke="currentColor" stroke-width="2.4"/><polyline points="3,8.5 7.5,4 12,8.5" stroke="currentColor" stroke-width="2.4"/><line x1="16.5" y1="4" x2="16.5" y2="20" stroke="currentColor" stroke-width="2.4"/><polyline points="12,15.5 16.5,20 21,15.5" stroke="currentColor" stroke-width="2.4"/></svg></span><div><b>Víc nebo míň</b><small>Každý den jiná kategorie</small></div><span class="stav"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span></div><div class="o-karta" data-i="6"><span class="t" style="background:#BFE29A;--papir-glyf:#BFE29A"><svg class="glyf" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke-linecap="round" stroke-linejoin="round"><polygon points="9.9,6.65 10.46,6.65 10.39,5.98 10.99,5.88 11.4,6.17 11.68,7.06 11.96,6.94 13.1,7.24 13.28,7.57 13.68,7.56 13.72,7.93 14.85,7.73 15.16,8.11 14.42,8.93 14.89,9.12 15.92,10.51 16.44,10.04 17.08,9.87 16.68,8.79 17.64,9.07 18.43,9.77 19.33,9.41 19.46,9.88 18.92,10.21 19.08,10.44 19.41,10.49 19.76,11.11 20.39,10.96 20.29,10.74 21.24,11.44 22.06,11.42 22.3,12.42 22.87,12.68 23.0,13.45 22.03,13.6 21.54,14.3 20.72,14.85 20.53,15.79 20.07,15.92 19.4,16.71 18.77,16.97 17.57,16.73 16.85,18.01 16.61,17.44 15.97,17.36 15.46,17.0 14.94,17.39 14.06,17.32 13.18,16.66 12.73,16.74 11.41,16.09 10.99,16.34 10.96,16.06 10.46,15.98 10.37,17.13 9.87,17.15 9.46,18.16 8.76,17.82 8.29,18.26 7.4,18.03 7.24,17.53 6.66,17.2 5.99,16.29 5.39,16.23 4.01,14.53 3.29,14.35 2.85,13.85 2.37,12.64 2.0,12.27 2.44,11.42 1.55,10.75 1.0,9.39 1.31,9.45 1.73,10.17 1.85,9.67 2.42,9.02 3.42,8.74 3.85,8.94 4.04,8.5 4.53,8.47 5.21,7.81 5.47,7.97 5.82,7.41 6.72,7.33 6.91,7.04 8.4,6.54 8.5,6.33 8.04,6.03 8.2,5.75 8.83,5.74 9.14,6.06 9.05,6.37 9.31,6.33 9.26,6.72 9.73,6.89" fill="currentColor"/><g transform="translate(12.4 14)"><path d="M0 0 C0 0 -3.6 -3.8 -3.6 -6.2 A3.6 3.6 0 0 1 3.6 -6.2 C3.6 -3.8 0 0 0 0 Z" fill="var(--papir-glyf, #fff)" stroke="currentColor" stroke-width="0.9"/><circle cx="0" cy="-6.2" r="1.3" fill="currentColor"/></g></svg></span><div><b>Kde leží?</b><small>Najdi město na prázdné mapě Česka</small></div><span class="stav"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span></div>
+        <div class="o-zavod"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2c3 2.5 4.5 6 4.5 10.5L18 16l-3 1-1 3h-4l-1-3-3-1 1.5-3.5C7.5 8 9 4.5 12 2z" fill="#FCC245"/><circle cx="12" cy="10" r="2" fill="#171A42"/></svg><div><b>Závod ke hvězdám</b><small>Kamarádka tě zve: kód 31274</small></div><span>Hrát</span></div>
+      </div>
     </div>
   </div>
 </div>
 
-<section>
+<section id="hry">
   <div class="obal">
-    <h2>Sedm her, jeden šálek kávy</h2>
-    <p class="podnadpis">Všechny hry jsou původní a česky, od slovních hříček po zeměpis.</p>
-    <div class="hry">
-      <div class="hra"><div class="stitek" style="background:#D6E5C6">4</div><h3>Čtveřice</h3><p>Rozděl 16 slov do čtyř skupin. Pozor na přesmyčky a slova, která se tváří, že patří jinam.</p></div>
-      <div class="hra"><div class="stitek" style="background:#CAD5EC">5</div><h3>Pětka</h3><p>Uhodni slovo o pěti písmenech na šest pokusů. Každý tip musí být skutečné české slovo.</p></div>
-      <div class="hra"><div class="stitek" style="background:#F4DDA8">✿</div><h3>Kopretina</h3><p>Skládej slova z písmen na květu. Prostřední písmeno je v každém slově.</p></div>
-      <div class="hra"><div class="stitek" style="background:#EDC7C0">~</div><h3>Vlákna</h3><p>Najdi v mřížce slova na téma dne a hlavní slovo, které vede přes celou plochu.</p></div>
-      <div class="hra"><div class="stitek" style="background:#D7C7E5">?</div><h3>Odhal slovo</h3><p>Šest nápověd od nejzáludnější po nejsnazší. Čím dřív uhodneš, tím víc bodů.</p></div>
-      <div class="hra"><div class="stitek" style="background:#F1D2C1">⇅</div><h3>Víc nebo míň</h3><p>Je to vyšší, delší, nebo starší? Karty jdou po sobě s blízkými hodnotami.</p></div>
-      <div class="hra"><div class="stitek" style="background:#C2DABA">⌖</div><h3>Kde leží?</h3><p>Na prázdné mapě Česka klepni tam, kde leží dané město. Body podle vzdálenosti.</p></div>
+    <div class="hlavicka vynorit"><span class="nadpisek">Denní hry</span><h2>Sedm her, jeden šálek kávy</h2><p>Každý den o půlnoci nové hádanky. Všichni hrají totéž, takže je máte s přáteli o čem probírat.</p></div>
+    <div class="hry"><article class="hra vynorit" style="--tint:#F7C2AE;--zp:0.00s"><span class="t" style="background:#F7C2AE;--papir-glyf:#F7C2AE"><svg class="glyf" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7.5" height="7.5" rx="2" stroke="currentColor" stroke-width="1.9"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="2" stroke="currentColor" stroke-width="1.9"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="2" stroke="currentColor" stroke-width="1.9"/><rect x="-3.75" y="-3.75" width="7.5" height="7.5" rx="2" fill="currentColor" stroke="currentColor" stroke-width="1.9" transform="translate(17.25 5.75) rotate(12)"/></svg></span><h3>Čtveřice</h3><p class="pod">Rozděl 16 slov do čtyř skupin</p><p>Najdi, co spojuje čtyři slova. Pozor na návnady – některá se tváří, že patří jinam. A občas přijde i Zákeřná Čtveřice.</p></article><article class="hra vynorit" style="--tint:#B5D4F6;--zp:0.05s"><span class="t" style="background:#B5D4F6;--papir-glyf:#B5D4F6"><svg class="glyf" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="1.6" y="1.6" width="3.6" height="3.6" rx="0.9" fill="currentColor" fill-opacity="1"/><rect x="5.9" y="1.6" width="3.6" height="3.6" rx="0.9" fill="currentColor" fill-opacity="1"/><rect x="10.2" y="1.6" width="3.6" height="3.6" rx="0.9" fill="currentColor" fill-opacity="1"/><rect x="14.5" y="1.6" width="3.6" height="3.6" rx="0.9" fill="currentColor" fill-opacity="1"/><rect x="18.8" y="1.6" width="3.6" height="3.6" rx="0.9" fill="currentColor" fill-opacity="1"/><rect x="1.6" y="5.9" width="3.6" height="3.6" rx="0.9" fill="currentColor" fill-opacity="0.35"/><rect x="5.9" y="5.9" width="3.6" height="3.6" rx="0.9" fill="currentColor" fill-opacity="0.35"/><rect x="10.2" y="5.9" width="3.6" height="3.6" rx="0.9" fill="currentColor" fill-opacity="0.35"/><rect x="14.5" y="5.9" width="3.6" height="3.6" rx="0.9" fill="currentColor" fill-opacity="0.35"/><rect x="18.8" y="5.9" width="3.6" height="3.6" rx="0.9" fill="currentColor" fill-opacity="0.35"/><rect x="1.6" y="10.2" width="3.6" height="3.6" rx="0.9" fill="currentColor" fill-opacity="0.35"/><rect x="5.9" y="10.2" width="3.6" height="3.6" rx="0.9" fill="currentColor" fill-opacity="0.35"/><rect x="10.2" y="10.2" width="3.6" height="3.6" rx="0.9" fill="currentColor" fill-opacity="0.35"/><rect x="14.5" y="10.2" width="3.6" height="3.6" rx="0.9" fill="currentColor" fill-opacity="0.35"/><rect x="18.8" y="10.2" width="3.6" height="3.6" rx="0.9" fill="currentColor" fill-opacity="0.35"/><rect x="1.6" y="14.5" width="3.6" height="3.6" rx="0.9" fill="currentColor" fill-opacity="0.35"/><rect x="5.9" y="14.5" width="3.6" height="3.6" rx="0.9" fill="currentColor" fill-opacity="0.35"/><rect x="10.2" y="14.5" width="3.6" height="3.6" rx="0.9" fill="currentColor" fill-opacity="0.35"/><rect x="14.5" y="14.5" width="3.6" height="3.6" rx="0.9" fill="currentColor" fill-opacity="0.35"/><rect x="18.8" y="14.5" width="3.6" height="3.6" rx="0.9" fill="currentColor" fill-opacity="0.35"/><rect x="1.6" y="18.8" width="3.6" height="3.6" rx="0.9" fill="currentColor" fill-opacity="0.35"/><rect x="5.9" y="18.8" width="3.6" height="3.6" rx="0.9" fill="currentColor" fill-opacity="0.35"/><rect x="10.2" y="18.8" width="3.6" height="3.6" rx="0.9" fill="currentColor" fill-opacity="0.35"/><rect x="14.5" y="18.8" width="3.6" height="3.6" rx="0.9" fill="currentColor" fill-opacity="0.35"/><rect x="18.8" y="18.8" width="3.6" height="3.6" rx="0.9" fill="currentColor" fill-opacity="0.35"/></svg></span><h3>Pětka</h3><p class="pod">Slovo o pěti písmenech na šest pokusů</p><p>Barvy ti napoví, která písmena sedí. Každý tip musí být skutečné české slovo.</p></article><article class="hra vynorit" style="--tint:#F9DC82;--zp:0.10s"><span class="t" style="background:#F9DC82;--papir-glyf:#F9DC82"><svg class="glyf" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="0" cy="-6.8" rx="2.6" ry="3.6" stroke="currentColor" stroke-width="1.7" transform="translate(12 12) rotate(0)"/><ellipse cx="0" cy="-6.8" rx="2.6" ry="3.6" stroke="currentColor" stroke-width="1.7" transform="translate(12 12) rotate(60)"/><ellipse cx="0" cy="-6.8" rx="2.6" ry="3.6" stroke="currentColor" stroke-width="1.7" transform="translate(12 12) rotate(120)"/><ellipse cx="0" cy="-6.8" rx="2.6" ry="3.6" stroke="currentColor" stroke-width="1.7" transform="translate(12 12) rotate(180)"/><ellipse cx="0" cy="-6.8" rx="2.6" ry="3.6" stroke="currentColor" stroke-width="1.7" transform="translate(12 12) rotate(240)"/><ellipse cx="0" cy="-6.8" rx="2.6" ry="3.6" stroke="currentColor" stroke-width="1.7" transform="translate(12 12) rotate(300)"/><circle cx="12" cy="12" r="3.1" fill="currentColor"/></svg></span><h3>Kopretina</h3><p class="pod">Co nejvíc slov z písmen na květu</p><p>Prostřední písmeno je v každém slově. Šplhej po hodnostech až ke Kopretině – a po půlnoci do bonusu.</p></article><article class="hra vynorit" style="--tint:#CBB6F4;--zp:0.15s"><span class="t" style="background:#CBB6F4;--papir-glyf:#CBB6F4"><svg class="glyf" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke-linecap="round" stroke-linejoin="round"><polyline points="5,19 5,5 12,5 12,19 19,19 19,5" stroke="currentColor" stroke-width="2.2"/><circle cx="5" cy="5" r="2" fill="currentColor"/><circle cx="12" cy="5" r="2" fill="currentColor"/><circle cx="19" cy="5" r="2" fill="currentColor"/><circle cx="5" cy="12" r="2" fill="currentColor"/><circle cx="12" cy="12" r="2" fill="currentColor"/><circle cx="19" cy="12" r="2" fill="currentColor"/><circle cx="5" cy="19" r="2" fill="currentColor"/><circle cx="12" cy="19" r="2" fill="currentColor"/><circle cx="19" cy="19" r="2" fill="currentColor"/></svg></span><h3>Vlákna</h3><p class="pod">Najdi slova na téma v mřížce</p><p>Slova se klikatí mřížkou písmen všemi směry a dohromady ji celou vyplní.</p></article><article class="hra vynorit" style="--tint:#A3E2CF;--zp:0.20s"><span class="t" style="background:#A3E2CF;--papir-glyf:#A3E2CF"><svg class="glyf" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17 A9 9 0 0 1 21 17" stroke="currentColor" stroke-width="2"/><line x1="12" y1="17" x2="16.2" y2="11.6" stroke="currentColor" stroke-width="2.5"/><circle cx="12" cy="17" r="2.1" fill="currentColor"/></svg></span><h3>Odhad dne</h3><p class="pod">Tři otázky, jedno číslo, co nejblíž</p><p>Kolik schodů má rozhledna? Kdy vznikla? Čím blíž tipneš, tím víc bodů.</p></article><article class="hra vynorit" style="--tint:#F5B3D0;--zp:0.25s"><span class="t" style="background:#F5B3D0;--papir-glyf:#F5B3D0"><svg class="glyf" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke-linecap="round" stroke-linejoin="round"><line x1="7.5" y1="20" x2="7.5" y2="4" stroke="currentColor" stroke-width="2.4"/><polyline points="3,8.5 7.5,4 12,8.5" stroke="currentColor" stroke-width="2.4"/><line x1="16.5" y1="4" x2="16.5" y2="20" stroke="currentColor" stroke-width="2.4"/><polyline points="12,15.5 16.5,20 21,15.5" stroke="currentColor" stroke-width="2.4"/></svg></span><h3>Víc nebo míň</h3><p class="pod">Každý den jiná kategorie</p><p>Je to výš, dál, nebo dřív? Karty jdou po sobě stále těsněji. Máš dva pokusy.</p></article><article class="hra vynorit" style="--tint:#BFE29A;--zp:0.30s"><span class="t" style="background:#BFE29A;--papir-glyf:#BFE29A"><svg class="glyf" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke-linecap="round" stroke-linejoin="round"><polygon points="9.9,6.65 10.46,6.65 10.39,5.98 10.99,5.88 11.4,6.17 11.68,7.06 11.96,6.94 13.1,7.24 13.28,7.57 13.68,7.56 13.72,7.93 14.85,7.73 15.16,8.11 14.42,8.93 14.89,9.12 15.92,10.51 16.44,10.04 17.08,9.87 16.68,8.79 17.64,9.07 18.43,9.77 19.33,9.41 19.46,9.88 18.92,10.21 19.08,10.44 19.41,10.49 19.76,11.11 20.39,10.96 20.29,10.74 21.24,11.44 22.06,11.42 22.3,12.42 22.87,12.68 23.0,13.45 22.03,13.6 21.54,14.3 20.72,14.85 20.53,15.79 20.07,15.92 19.4,16.71 18.77,16.97 17.57,16.73 16.85,18.01 16.61,17.44 15.97,17.36 15.46,17.0 14.94,17.39 14.06,17.32 13.18,16.66 12.73,16.74 11.41,16.09 10.99,16.34 10.96,16.06 10.46,15.98 10.37,17.13 9.87,17.15 9.46,18.16 8.76,17.82 8.29,18.26 7.4,18.03 7.24,17.53 6.66,17.2 5.99,16.29 5.39,16.23 4.01,14.53 3.29,14.35 2.85,13.85 2.37,12.64 2.0,12.27 2.44,11.42 1.55,10.75 1.0,9.39 1.31,9.45 1.73,10.17 1.85,9.67 2.42,9.02 3.42,8.74 3.85,8.94 4.04,8.5 4.53,8.47 5.21,7.81 5.47,7.97 5.82,7.41 6.72,7.33 6.91,7.04 8.4,6.54 8.5,6.33 8.04,6.03 8.2,5.75 8.83,5.74 9.14,6.06 9.05,6.37 9.31,6.33 9.26,6.72 9.73,6.89" fill="currentColor"/><g transform="translate(12.4 14)"><path d="M0 0 C0 0 -3.6 -3.8 -3.6 -6.2 A3.6 3.6 0 0 1 3.6 -6.2 C3.6 -3.8 0 0 0 0 Z" fill="var(--papir-glyf, #fff)" stroke="currentColor" stroke-width="0.9"/><circle cx="0" cy="-6.2" r="1.3" fill="currentColor"/></g></svg></span><h3>Kde leží?</h3><p class="pod">Najdi město na prázdné mapě Česka</p><p>Klepni na mapu tam, kde město leží. Body podle toho, o kolik kilometrů ses minul.</p></article><a class="hra hra-zavod vynorit" href="#zavod" style="--tint:#FCC245;--zp:.35s"><span class="t"><svg class="glyf" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2c3 2.5 4.5 6 4.5 10.5L18 16l-3 1-1 3h-4l-1-3-3-1 1.5-3.5C7.5 8 9 4.5 12 2z" fill="#171A42"/><circle cx="12" cy="10" r="2" fill="#FCC245"/></svg></span><h3>Závod ke hvězdám</h3><p class="pod">Bonus: hra pro 2–4 hráče</p><p>Živý kvíz s přáteli nebo proti počítači. Kdo dřív postaví raketu, vyhrává.</p></a></div>
+  </div>
+</section>
+
+<section class="ukazka-pas" id="ukazka">
+  <div class="obal ukazka">
+    <div class="vynorit">
+      <span class="nadpisek">Vyzkoušej si to</span>
+      <h2>Uhodneš dnešní slovo?</h2>
+      <p style="color:var(--muted);font-size:19px;margin:0">Tohle je Pětka. Napiš slovo o pěti písmenech a barvy ti prozradí, jak blízko jsi. Máš šest pokusů. Diakritiku neřeš – Č je stejné jako C.</p>
+      <ul class="legenda">
+        <li><i style="background:#5FA37A">A</i>Písmeno je ve slově na správném místě.</li>
+        <li><i style="background:#D9B24C">S</i>Písmeno ve slově je, ale jinde.</li>
+        <li><i style="background:#A3AAB3">K</i>Písmeno ve slově není.</li>
+      </ul>
+      <p style="color:var(--muted);font-size:15px;margin-top:18px">V aplikaci je slovo každý den jiné a hlídá ho celý slovník. Tady je jen malá ochutnávka.</p>
+    </div>
+    <div class="p-hra vynorit" data-petka>
+      <div class="p-hlava"><b>Pětka</b><small>ukázka</small></div>
+      <div class="p-mrizka" aria-live="polite"></div>
+      <div class="p-zprava" role="status"></div>
+      <div class="klavesnice"></div>
+      <button class="p-znovu" type="button">Zkusit jiné slovo</button>
     </div>
   </div>
 </section>
 
-<section class="pas">
+<section class="zavod" id="zavod">
+  <div class="hvezdy"></div>
   <div class="obal">
-    <div class="trojice">
-      <div><div class="zarovka">1</div><h3>Každý den nové</h3><p>O půlnoci se objeví nové hádanky. Všichni hrají ve stejný den totéž.</p></div>
-      <div><div class="zarovka">2</div><h3>Série a odznaky</h3><p>Hraj den co den, sbírej odznaky a závoď s přáteli v Game Center.</p></div>
-      <div><div class="zarovka">3</div><h3>Archiv</h3><p>Zmeškaný den si můžeš zahrát později. Celý den odemkne jedna krátká reklama.</p></div>
+    <div class="vynorit">
+      <span class="nadpisek">Hra pro 2–4 hráče</span>
+      <div class="hlavicka" style="margin:0"><h2>Závod ke hvězdám</h2><p>Živý kvíz, ve kterém každá správná odpověď přidá díl tvé rakety. Kdo ji první postaví, odstartuje. A když soupeř vede? Pošli na něj meteorit.</p></div>
+      <div class="vyhody">
+        <div><b>S přáteli online</b><span>Přes Game Center, i když nejste přátelé.</span></div>
+        <div><b>Proti počítači</b><span>Tři obtížnosti, kdykoli i bez signálu.</span></div>
+        <div><b>Rakety a vzlety</b><span>Odemykej nové vzhledy a animace vítěze.</span></div>
+        <div><b>Rozstřel</b><span>Při shodě rozhodne číselná otázka.</span></div>
+      </div>
+      <div class="kod">Pozvi kamaráda kódem: <i>3</i><i>1</i><i>2</i><i>7</i><i>4</i></div>
+    </div>
+    <div class="plan vynorit" aria-label="Ukázka hry Závod ke hvězdám">
+      <span class="nazev">MISE · KOLO 7</span>
+      <div class="rakety"><div class="raketa vede"><svg viewBox="0 0 60 190"><path class="plamen" d="M20 152 Q30 186 40 152 Z" fill="#FCC245"/><path class="plamen" d="M25 152 Q30 172 35 152 Z" fill="#fff"/><path d="M10 150 L14 132 L14 150 Z M50 150 L46 132 L46 150 Z" fill="#70C6F7"/><rect x="14" y="132" width="32" height="16" rx="4" fill="#70C6F7" opacity="0.75"/><rect x="14" y="114" width="32" height="16" rx="4" fill="#70C6F7" opacity="1.0"/><rect x="14" y="96" width="32" height="16" rx="4" fill="#70C6F7" opacity="0.75"/><rect x="14" y="78" width="32" height="16" rx="4" fill="#70C6F7" opacity="1.0"/><rect x="14" y="60" width="32" height="16" rx="4" fill="#70C6F7" opacity="0.75"/><rect x="14" y="42" width="32" height="16" rx="4" fill="#70C6F7" opacity="1.0"/><path d="M14 42 Q30 8 46 42 Z" fill="#fff" opacity=".92"/><circle cx="30" cy="51" r="5" fill="#0C0E2A" stroke="#C7DEF7" stroke-width="2"/></svg><small>Ty</small></div><div class="raketa"><svg viewBox="0 0 60 190"><rect x="14" y="42" width="32" height="108" rx="6" fill="none" stroke="rgba(199,222,247,.35)" stroke-dasharray="4 4"/><path d="M10 150 L14 132 L14 150 Z M50 150 L46 132 L46 150 Z" fill="#F7A072"/><rect x="14" y="132" width="32" height="16" rx="4" fill="#F7A072" opacity="0.75"/><rect x="14" y="114" width="32" height="16" rx="4" fill="#F7A072" opacity="1.0"/><rect x="14" y="96" width="32" height="16" rx="4" fill="#F7A072" opacity="0.75"/><rect x="14" y="78" width="32" height="16" rx="4" fill="#F7A072" opacity="1.0"/><circle cx="30" cy="87" r="5" fill="#0C0E2A" stroke="#C7DEF7" stroke-width="2"/></svg><small>Jana</small></div><div class="raketa"><svg viewBox="0 0 60 190"><rect x="14" y="42" width="32" height="108" rx="6" fill="none" stroke="rgba(199,222,247,.35)" stroke-dasharray="4 4"/><path d="M10 150 L14 132 L14 150 Z M50 150 L46 132 L46 150 Z" fill="#7BD387"/><rect x="14" y="132" width="32" height="16" rx="4" fill="#7BD387" opacity="0.75"/><rect x="14" y="114" width="32" height="16" rx="4" fill="#7BD387" opacity="1.0"/><rect x="14" y="96" width="32" height="16" rx="4" fill="#7BD387" opacity="0.75"/><circle cx="30" cy="105" r="5" fill="#0C0E2A" stroke="#C7DEF7" stroke-width="2"/></svg><small>Petr</small></div><div class="raketa"><svg viewBox="0 0 60 190"><rect x="14" y="42" width="32" height="108" rx="6" fill="none" stroke="rgba(199,222,247,.35)" stroke-dasharray="4 4"/><path d="M10 150 L14 132 L14 150 Z M50 150 L46 132 L46 150 Z" fill="#C49CFC"/><rect x="14" y="132" width="32" height="16" rx="4" fill="#C49CFC" opacity="0.75"/><rect x="14" y="114" width="32" height="16" rx="4" fill="#C49CFC" opacity="1.0"/><rect x="14" y="96" width="32" height="16" rx="4" fill="#C49CFC" opacity="0.75"/><rect x="14" y="78" width="32" height="16" rx="4" fill="#C49CFC" opacity="1.0"/><rect x="14" y="60" width="32" height="16" rx="4" fill="#C49CFC" opacity="0.75"/><circle cx="30" cy="69" r="5" fill="#0C0E2A" stroke="#C7DEF7" stroke-width="2"/></svg><small>Eva</small></div></div>
+      <div class="zeme"></div>
     </div>
   </div>
 </section>
 
-<section>
-  <div class="obal" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px;align-items:center">
-    <div class="petka" aria-label="Ukázka hry Pětka">
-      <span class="x">B</span><span class="x">O</span><span class="x">U</span><span class="x">Ř</span><span class="x">E</span>
-      <span class="x">K</span><span class="y">A</span><span class="x">P</span><span class="y">S</span><span class="g">A</span>
-      <span class="g">S</span><span class="g">L</span><span class="g">Á</span><span class="g">M</span><span class="g">A</span>
-    </div>
-    <div>
-      <h2>Hraj si s jazykem</h2>
-      <p class="podnadpis">Přesmyčky, výměny písmen, skrytá slova i ustálená spojení. Hádanky vymýšlíme tak, aby měly vždy jediné správné řešení.</p>
-      <img src="img/bryle.png" alt="" style="width:160px;opacity:.9">
-    </div>
-    <div class="mapa-k" aria-label="Ukázka hry Kde leží?">
-      <div class="u-hlava">Kde leží?</div><div class="mesto">Telč</div><div class="km">Vedle o 25 km · +79 bodů</div>
+<section id="pratele">
+  <div class="obal">
+    <div class="hlavicka stred vynorit"><span class="nadpisek">S přáteli</span><h2>Hádanky jsou lepší ve dvou</h2><p>Bez účtů a registrací. Přátelé se přidávají osobním kódem.</p></div>
+    <div class="mrizka-4">
+      <div class="funkce vynorit" style="--zp:0s"><span class="ikonka" style="--b:#F9DC82"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0V4z"/><path d="M17 5h3v2a3 3 0 0 1-3 3M7 5H4v2a3 3 0 0 0 3 3"/></svg></span><h3>Výzvy</h3><p>Založ několikadenní souboj o body a pozvi kamarády. Kdo bude po týdnu nahoře?</p></div>
+      <div class="funkce vynorit" style="--zp:.06s"><span class="ikonka" style="--b:#B5D4F6"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></span><h3>Žebříčky</h3><p>Série, body za týden i měsíc. Mezi přáteli i v Game Center.</p></div>
+      <div class="funkce vynorit" style="--zp:.12s"><span class="ikonka" style="--b:#A3E2CF"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><circle cx="17.5" cy="9" r="2.5"/><path d="M16 14.2A5 5 0 0 1 22 19"/></svg></span><h3>Jak hráli ostatní</h3><p>Po dohrání uvidíš, jak sis vedl proti všem, kdo dnes hráli.</p><div class="histogram" aria-hidden="true"><span style="height:18%" data-l="1"></span><span style="height:46%" data-l="2"></span><span class="ja" style="height:88%" data-l="3"></span><span style="height:100%" data-l="4"></span><span style="height:60%" data-l="5"></span><span style="height:30%" data-l="6"></span></div></div>
+      <div class="funkce vynorit" style="--zp:.18s"><span class="ikonka" style="--b:#CBB6F4"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></span><h3>Profil</h3><p>Přezdívka, avatar a úroveň. Vidí je jen přátelé, které si přidáš.</p></div>
     </div>
   </div>
 </section>
 
+<section class="sbirka-pas" id="sbirka">
+  <div class="hlavicka stred vynorit obal"><span class="nadpisek">Sbírka</span><h2>Hraj si to po svém</h2><p>Za hraní odemykáš motivy, ikony aplikace, rakety i odznaky. Nic se nekupuje.</p></div>
+  <div class="obal">
+    <div class="motivy vynorit"><span><i style="--b:linear-gradient(135deg,#CFE7FA,#BFE29A)"></i>Živý svět</span><span><i style="--b:linear-gradient(135deg,#F2A65A,#B5523B)"></i>Podzim</span><span><i style="--b:linear-gradient(135deg,#1D2B53,#9FD3F5)"></i>Zimní noc</span><span><i style="--b:linear-gradient(135deg,#0B3C5D,#2EC4B6)"></i>Hlubina</span><span><i style="--b:linear-gradient(135deg,#0B1026,#7CF2C8)"></i>Polární záře</span><span><i style="--b:linear-gradient(135deg,#FBF1F3,#F5A3BD)"></i>Sakura</span><span><i style="--b:linear-gradient(135deg,#14002E,#FF3FD1)"></i>Neon</span><span><i style="--b:linear-gradient(135deg,#0C0E2A,#7C5CFF)"></i>Vesmír</span><span><i style="--b:linear-gradient(135deg,#10231A,#F9E27D)"></i>Světlušky</span><span><i style="--b:linear-gradient(135deg,#FFF6E8,#E9765B)"></i>Origami</span><span><i style="--b:linear-gradient(135deg,#2B2D42,#8BD450)"></i>Pixel</span><span><i style="--b:conic-gradient(#FFCF69,#7BD387,#70C6F7,#C49CFC,#FFCF69)"></i>A další…</span></div>
+    <div class="poklad vynorit"><div class="mince" aria-hidden="true">?</div><div><h3>Tajemný poklad</h3><p>Po každé dohrané hře ti může padnout opravdu vzácný poklad. Jak vypadá, uvidíš, až ho najdeš.</p></div></div>
+  </div>
+</section>
+
+<section id="jak">
+  <div class="obal">
+    <div class="hlavicka vynorit"><span class="nadpisek">Jak to funguje</span><h2>Pár minut denně, radost na celý den</h2></div>
+    <div class="kroky">
+      <div class="krok vynorit"><h3>Každý den nové</h3><p>O půlnoci se objeví nové hádanky. Všichni v Česku hrají ve stejný den totéž.</p></div>
+      <div class="krok vynorit" style="--zp:.08s"><h3>Série a odznaky</h3><p>Série roste za každý odehraný den, i když se zrovna nedaří. Za týden v řadě dostaneš zmrazení série.</p></div>
+      <div class="krok vynorit" style="--zp:.16s"><h3>Archiv</h3><p>Zmeškaný den si zahraješ později. Celý den odemkne jedna krátká reklama a zůstane otevřený.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="zaver">
+  <div class="obal">
+    <div class="karta vynorit">
+      <img src="ikona.jpg" alt="Ikona aplikace Intelektuál" width="104" height="104">
+      <div><h2>Dnešní hádanky čekají</h2><p>Zdarma pro iPhone a iPad. Bez účtu, česky, na pár minut denně.</p><span class="android">Verze pro Android se připravuje.</span></div>
+      <div class="akce"><a class="app-store" href="https://apps.apple.com/cz/app/id6828835879"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.37 12.6c-.02-2.33 1.9-3.45 1.99-3.5-1.08-1.59-2.77-1.8-3.37-1.83-1.43-.15-2.8.84-3.53.84-.73 0-1.85-.82-3.04-.8-1.56.02-3 .91-3.81 2.31-1.62 2.82-.41 7 1.17 9.29.77 1.12 1.69 2.38 2.89 2.33 1.16-.05 1.6-.75 3-.75s1.8.75 3.03.73c1.25-.02 2.04-1.14 2.81-2.27.88-1.3 1.25-2.56 1.27-2.62-.03-.01-2.42-.93-2.44-3.7ZM14.06 5.75c.64-.78 1.07-1.85.95-2.92-.92.04-2.03.61-2.69 1.39-.59.68-1.1 1.77-.97 2.82 1.03.08 2.07-.52 2.71-1.29Z"/></svg><span><small>Stáhnout zdarma v</small><b>App Storu</b></span></a></div>
+    </div>
+  </div>
+</section>
+</main>
 <footer>
   <div class="obal">
-    <span>Intelektuál · HefDev 2026</span>
-    <span><a href="podpora.html">Podpora</a> · <a href="soukromi.html">Zásady ochrany osobních údajů</a></span>
+    <div>
+      <a class="znacka" href="./"><img src="ikona.jpg" alt="" width="36" height="36">Intelektuál</a>
+      <p>Sedm chytrých českých her na každý den. Pro iPhone a iPad, zdarma.</p>
+    </div>
+    <div>
+      <h4>Aplikace</h4>
+      <a href="./#hry">Hry</a><a href="./#zavod">Závod ke hvězdám</a><a href="./#pratele">S přáteli</a><a href="https://apps.apple.com/cz/app/id6828835879">App Store</a>
+    </div>
+    <div>
+      <h4>Informace</h4>
+      <a href="podpora.html">Podpora a časté otázky</a><a href="soukromi.html">Ochrana soukromí</a><a href="zdroje.html">Zdroje dat a licence</a><a href="mailto:hefdev@icloud.com">hefdev@icloud.com</a>
+    </div>
   </div>
+  <div class="spodek"><div class="obal"><span>Intelektuál · HefDev 2026</span><span>Vyrobeno v Česku</span></div></div>
 </footer>
+<script src="app.js" defer></script>
 </body>
 </html>
