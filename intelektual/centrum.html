@@ -1,0 +1,783 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Centrum">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="theme-color" content="#f4f6fb" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14182a" media="(prefers-color-scheme: dark)">
+<link rel="apple-touch-icon" id="touchIcon" href="data:image/png;base64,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">
+<title>Intelektuál – řídící centrum</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg:#f4f6fb; --card:#fff; --ink:#262e4a; --muted:#6b7491; --line:#e3e7f0;
+    --accent:#262e4a; --accentInk:#fff; --soft:#eef1f7; --ok:#1f8a4c; --okSoft:#e3f5ea;
+    --bad:#c8372d; --badSoft:#fbe7e5; --gold:#ffc42e; --goldSoft:#fff4d6; --goldInk:#7a5600;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg:#14182a; --card:#1e2338; --ink:#eef1fa; --muted:#9aa2bf; --line:#2c3350;
+      --accent:#ffc42e; --accentInk:#1b1f33; --soft:#272d47; --ok:#5fd394; --okSoft:#1d3a2b;
+      --bad:#ff7a6e; --badSoft:#3f2226; --goldSoft:#3a3220; --goldInk:#ffd877;
+    }
+  }
+  * { box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
+  html, body { margin:0; background:var(--bg); color:var(--ink); }
+  body {
+    font-family:-apple-system, "SF Pro Rounded", system-ui, sans-serif;
+    padding:calc(env(safe-area-inset-top) + 16px) 16px calc(env(safe-area-inset-bottom) + 96px);
+    max-width:560px; margin:0 auto; min-height:100vh;
+  }
+  header { display:flex; align-items:center; gap:12px; margin-bottom:16px; }
+  header .logo { width:44px; height:44px; border-radius:12px; flex:none; }
+  header h1 { font-size:22px; margin:0; line-height:1.1; }
+  header p { margin:2px 0 0; color:var(--muted); font-size:14px; }
+  .card { background:var(--card); border-radius:22px; padding:18px; box-shadow:0 8px 28px rgba(20,24,42,.08); margin-bottom:14px; }
+  .small { display:block; font-size:13px; font-weight:700; letter-spacing:.06em; color:var(--muted); text-transform:uppercase; margin:0 0 10px; }
+  input.field {
+    width:100%; font:inherit; font-size:17px; padding:14px; border-radius:14px; border:2px solid var(--line);
+    background:var(--bg); color:var(--ink); outline:none; margin-bottom:10px;
+  }
+  input.field:focus { border-color:var(--accent); }
+  input.word { font-size:26px; font-weight:800; letter-spacing:.04em; text-transform:uppercase; }
+  button {
+    font:inherit; font-weight:800; font-size:17px; border:0; border-radius:999px; padding:15px; width:100%;
+    cursor:pointer; touch-action:manipulation;
+  }
+  button.primary { background:var(--accent); color:var(--accentInk); }
+  button.secondary { background:var(--soft); color:var(--ink); margin-top:10px; font-size:16px; padding:13px; }
+  button.link { background:none; color:var(--muted); font-size:15px; font-weight:600; padding:10px; margin-top:4px; }
+  button:disabled { opacity:.45; }
+  .hint { min-height:20px; font-size:14px; margin:4px 2px 0; color:var(--muted); line-height:1.45; }
+  .hint.err { color:var(--bad); }
+  .status { border-radius:16px; padding:12px 14px; font-size:15px; line-height:1.4; display:none; margin-bottom:14px; }
+  .status.show { display:block; }
+  .status.ok { background:var(--okSoft); color:var(--ok); }
+  .status.bad { background:var(--badSoft); color:var(--bad); }
+  .status.info { background:var(--soft); color:var(--ink); }
+  .status button { width:auto; padding:6px 14px; font-size:14px; margin:8px 0 0; background:var(--card); color:var(--ink); }
+  .hidden { display:none !important; }
+  .empty { color:var(--muted); font-size:15px; padding:4px 2px; line-height:1.5; }
+  .spin { display:inline-block; width:14px; height:14px; border:2px solid currentColor; border-right-color:transparent; border-radius:50%; animation:sp .7s linear infinite; vertical-align:-2px; margin-right:6px; }
+  @keyframes sp { to { transform:rotate(360deg); } }
+
+  nav.tabs {
+    position:fixed; left:0; right:0; bottom:0; z-index:5;
+    display:flex; justify-content:center; gap:4px;
+    padding:8px 10px calc(env(safe-area-inset-bottom) + 8px);
+    background:color-mix(in srgb, var(--card) 88%, transparent);
+    backdrop-filter:saturate(1.6) blur(18px); -webkit-backdrop-filter:saturate(1.6) blur(18px);
+    border-top:1px solid var(--line);
+  }
+  nav.tabs button {
+    flex:1; max-width:120px; background:none; color:var(--muted); font-size:12px; font-weight:700;
+    padding:6px 4px; border-radius:14px; display:flex; flex-direction:column; align-items:center; gap:3px; position:relative;
+  }
+  nav.tabs button svg { width:24px; height:24px; }
+  nav.tabs button.on { color:var(--ink); background:var(--soft); }
+  nav.tabs .badge {
+    position:absolute; top:2px; left:calc(50% + 6px); min-width:18px; height:18px; padding:0 5px; border-radius:9px;
+    background:var(--bad); color:#fff; font-size:11px; line-height:18px; font-weight:800;
+  }
+
+  .sugg { padding:14px 0; border-bottom:1px solid var(--line); }
+  .sugg:first-child { padding-top:2px; }
+  .sugg:last-child { border-bottom:0; padding-bottom:2px; }
+  .sugg .top { display:flex; align-items:baseline; justify-content:space-between; gap:10px; }
+  .sugg .w { font-size:26px; font-weight:900; letter-spacing:.04em; word-break:break-all; }
+  .sugg .n { flex:none; font-size:13px; font-weight:800; color:var(--goldInk); background:var(--goldSoft); border-radius:999px; padding:4px 10px; }
+  .sugg .meta { color:var(--muted); font-size:14px; margin:4px 0 10px; line-height:1.45; }
+  .sugg .meta a { color:inherit; font-weight:700; }
+  .sugg .meta .warn { color:var(--bad); font-weight:700; }
+  .sugg .acts { display:flex; gap:10px; margin-top:8px; }
+  .sugg input.fix { font-size:20px; font-weight:800; letter-spacing:.04em; text-transform:uppercase; margin:0; padding:10px 12px; }
+  .sugg .acts button { flex:1; padding:12px; font-size:16px; }
+  .sugg .acts .yes { background:var(--ok); color:#fff; }
+  .sugg .acts .no { background:var(--soft); color:var(--ink); }
+
+  ul.words { list-style:none; margin:0; padding:0; }
+  ul.words li { display:flex; align-items:center; justify-content:space-between; gap:10px; padding:10px 2px; border-bottom:1px solid var(--line); }
+  ul.words li:last-child { border-bottom:0; }
+  ul.words .w { font-weight:800; font-size:18px; letter-spacing:.03em; }
+  ul.words .tag { font-size:12px; color:var(--muted); margin-left:8px; font-weight:600; letter-spacing:0; }
+  ul.words .tag.ok { color:var(--ok); }
+  ul.words .tag.bad { color:var(--bad); }
+  ul.words button.del { width:auto; padding:7px 13px; font-size:14px; background:var(--soft); color:var(--muted); margin:0; flex:none; }
+  ul.words button.del.armed { background:var(--bad); color:#fff; }
+
+  .stats { display:grid; grid-template-columns:repeat(3, 1fr); gap:10px; }
+  .stat { background:var(--soft); border-radius:16px; padding:12px; }
+  .stat b { display:block; font-size:26px; font-weight:900; line-height:1.1; }
+  .stat span { font-size:12px; color:var(--muted); font-weight:700; }
+  .bars { margin-top:4px; }
+  .bar { display:flex; align-items:center; gap:10px; margin:7px 0; font-size:15px; }
+  .bar .l { width:38%; font-weight:800; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+  .bar .t { flex:1; height:10px; border-radius:5px; background:var(--soft); overflow:hidden; }
+  .bar .t i { display:block; height:100%; background:var(--gold); border-radius:5px; }
+  .bar .v { width:34px; text-align:right; color:var(--muted); font-weight:700; }
+  .soon { display:flex; gap:12px; align-items:flex-start; padding:10px 0; border-bottom:1px solid var(--line); }
+  .soon:last-child { border-bottom:0; }
+  .soon .ic { width:36px; height:36px; border-radius:11px; background:var(--soft); display:flex; align-items:center; justify-content:center; flex:none; font-size:18px; }
+  .soon b { display:block; font-size:16px; }
+  .soon span { color:var(--muted); font-size:14px; line-height:1.4; }
+  .pill { display:inline-block; font-size:11px; font-weight:800; letter-spacing:.05em; text-transform:uppercase; padding:3px 8px; border-radius:999px; background:var(--goldSoft); color:var(--goldInk); margin-left:6px; vertical-align:2px; }
+  details { color:var(--muted); font-size:14px; }
+  details summary { cursor:pointer; font-weight:700; padding:2px 0; }
+  .row { display:flex; align-items:center; justify-content:space-between; gap:12px; padding:6px 0; font-size:16px; }
+  .row input[type=checkbox] { width:22px; height:22px; accent-color:var(--ok); }
+  ol.steps { padding-left:20px; margin:6px 0 12px; line-height:1.55; font-size:15px; }
+  ol.steps a { color:inherit; font-weight:700; }
+  .foot { color:var(--muted); font-size:13px; text-align:center; padding:4px; }
+</style>
+</head>
+<body>
+<header>
+  <img class="logo" alt="" id="logo">
+  <div>
+    <h1>Řídící centrum</h1>
+    <p id="sub">Intelektuál</p>
+  </div>
+</header>
+
+<div id="status" class="status"></div>
+
+<section id="vLoading" class="card"><div class="empty"><span class="spin"></span>Načítám…</div></section>
+
+<section id="vLogin" class="hidden">
+  <div class="card">
+    <span class="small" id="loginTitle">Přihlášení</span>
+    <input id="email" class="field" type="email" placeholder="E-mail" autocomplete="username" autocapitalize="off" spellcheck="false">
+    <input id="pass" class="field" type="password" placeholder="Heslo" autocomplete="current-password">
+    <div id="loginHint" class="hint"></div>
+    <button id="btnLogin" class="primary">Přihlásit</button>
+    <button id="btnGoogle" class="secondary">Přihlásit přes Google</button>
+    <button id="btnCreate" class="link">Poprvé? Vytvořit účet</button>
+    <button id="btnReset" class="link">Zapomenuté heslo</button>
+  </div>
+</section>
+
+<section id="vVerify" class="hidden">
+  <div class="card">
+    <span class="small">Potvrď e-mail</span>
+    <p class="empty">Na <b id="verifyMail"></b> přišel odkaz pro potvrzení adresy. Klepni na něj a pak se vrať sem.</p>
+    <button id="btnVerified" class="primary">Už jsem potvrdil</button>
+    <button id="btnResend" class="secondary">Poslat odkaz znovu</button>
+    <button class="link js-logout">Odhlásit</button>
+  </div>
+</section>
+
+<section id="vDenied" class="hidden">
+  <div class="card">
+    <span class="small">Bez přístupu</span>
+    <p class="empty">Účet <b id="deniedMail"></b> nemá do řídícího centra přístup.</p>
+    <button class="secondary js-logout">Odhlásit</button>
+  </div>
+</section>
+
+<section id="vApp" class="hidden">
+
+  <div id="tabNavrhy">
+    <div class="card">
+      <span class="small">Ke schválení <span id="pendCount"></span></span>
+      <div id="pendList"></div>
+      <div id="pendEmpty" class="empty hidden">Žádné nové návrhy. Jakmile hráč v Kopretině klepne na „Chybí slovo?“, objeví se tady.</div>
+    </div>
+    <div class="card">
+      <details id="doneBox">
+        <summary>Vyřízené návrhy (<span id="doneCount">0</span>)</summary>
+        <ul id="doneList" class="words" style="margin-top:8px"></ul>
+      </details>
+    </div>
+  </div>
+
+  <div id="tabSlova" class="hidden">
+    <div class="card">
+      <span class="small">Přidat slovo ručně</span>
+      <input id="newWord" class="field word" type="text" autocomplete="off" autocorrect="off" autocapitalize="characters" spellcheck="false" enterkeyhint="done" placeholder="KALHOTY" maxlength="25">
+      <div id="newHint" class="hint">Platí pro všechny dny, kdy se dá v Kopretině složit.</div>
+      <button id="btnAdd" class="primary" disabled>Přidat</button>
+    </div>
+    <div class="card">
+      <span class="small">Schválená slova <span id="wordCount"></span></span>
+      <ul id="wordList" class="words"></ul>
+      <div id="wordEmpty" class="empty hidden">Zatím žádná schválená slova.</div>
+    </div>
+    <div class="card">
+      <details>
+        <summary>Zabudováno přímo v aplikaci (<span id="bundledCount"></span>)</summary>
+        <p id="bundled" style="line-height:1.6;word-spacing:.15em"></p>
+      </details>
+    </div>
+  </div>
+
+  <div id="tabStat" class="hidden">
+    <div class="card">
+      <span class="small">Návrhy slov</span>
+      <div class="stats">
+        <div class="stat"><b id="sToday">–</b><span>dnes</span></div>
+        <div class="stat"><b id="sWeek">–</b><span>7 dní</span></div>
+        <div class="stat"><b id="sAll">–</b><span>celkem</span></div>
+        <div class="stat"><b id="sPend">–</b><span>čeká</span></div>
+        <div class="stat"><b id="sOk">–</b><span>schváleno</span></div>
+        <div class="stat"><b id="sNo">–</b><span>zamítnuto</span></div>
+      </div>
+    </div>
+    <div class="card">
+      <span class="small">Nejčastěji navrhovaná slova</span>
+      <div id="topBars" class="bars"></div>
+      <div id="topEmpty" class="empty hidden">Zatím žádná data.</div>
+    </div>
+    <div class="card">
+      <span class="small">Další statistiky</span>
+      <div class="soon"><div class="ic">👥</div><div><b>Hráči a dohrané hry <span class="pill">brzy</span></b><span>Aktivní hráči, dohrané hry, výhry a prohry podle her (Firebase Analytics).</span></div></div>
+      <div class="soon"><div class="ic">💰</div><div><b>Výdělky z reklam <span class="pill">brzy</span></b><span>Dnešní a měsíční výdělek podle typu reklamy (AdMob).</span></div></div>
+      <div class="soon"><div class="ic">⬇️</div><div><b>Stahování z App Storu <span class="pill">brzy</span></b><span>Stažení a hodnocení po dnech.</span></div></div>
+    </div>
+  </div>
+
+  <div id="tabHry" class="hidden">
+    <div class="card">
+      <span class="small">Hry</span>
+      <div class="soon"><div class="ic">📅</div><div><b>Hádanky na dny <span class="pill">brzy</span></b><span>Co která hra nabídne na které datum a rychlá oprava chyb.</span></div></div>
+      <div class="soon"><div class="ic">🧪</div><div><b>Testovací hry <span class="pill">brzy</span></b><span>Rozpracované hry k vyzkoušení dřív, než je dostanou hráči.</span></div></div>
+    </div>
+  </div>
+
+  <div id="tabNast" class="hidden">
+    <div class="card">
+      <span class="small">Starší verze aplikace</span>
+      <p class="empty" style="margin-top:0">Verze 1.0.x čtou slova jen ze souboru obsah.json na webu. Když je zápis zapnutý, každé schválené slovo se uloží i tam.</p>
+      <div class="row"><span>Zapisovat i do obsah.json</span><input type="checkbox" id="syncGh"></div>
+      <div id="ghState" class="hint"></div>
+      <div id="ghSetup" class="hidden" style="margin-top:8px">
+        <ol class="steps">
+          <li>Na GitHubu otevři <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">nový fine-grained token</a>.</li>
+          <li>Repository access: <b>Only select repositories</b> → <b>HFNK1.github.io</b>.</li>
+          <li>Permissions → Repository → <b>Contents: Read and write</b>.</li>
+        </ol>
+        <input id="ghToken" class="field" type="password" placeholder="github_pat_…" autocomplete="off" autocapitalize="off" spellcheck="false">
+        <button id="btnGhSave" class="primary">Uložit token</button>
+      </div>
+      <button id="btnGhForget" class="link hidden">Odebrat token z tohoto zařízení</button>
+    </div>
+    <div class="card">
+      <span class="small">Účet</span>
+      <p class="empty" style="margin-top:0">Přihlášen: <b id="whoami"></b></p>
+      <button class="secondary js-logout">Odhlásit</button>
+    </div>
+    <div class="foot">Řídící centrum · verze 1</div>
+  </div>
+</section>
+
+<nav class="tabs hidden" id="tabs">
+  <button data-tab="Navrhy" class="on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v12H8l-4 4z"/><path d="M8 9h8M8 12h5"/></svg>Návrhy<span class="badge hidden" id="badge"></span></button>
+  <button data-tab="Slova"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12 2v4M12 18v4M2 12h4M18 12h4M4.9 4.9l2.8 2.8M16.3 16.3l2.8 2.8M4.9 19.1l2.8-2.8M16.3 7.7l2.8-2.8"/></svg>Slova</button>
+  <button data-tab="Stat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>Statistiky</button>
+  <button data-tab="Hry"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>Hry</button>
+  <button data-tab="Nast"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg>Nastavení</button>
+</nav>
+
+<script type="module">
+import { initializeApp } from "https://www.gstatic.com/firebasejs/13.5.1/firebase-app.js";
+import {
+  getAuth, onAuthStateChanged, signInWithEmailAndPassword, createUserWithEmailAndPassword,
+  sendEmailVerification, sendPasswordResetEmail, signInWithPopup, GoogleAuthProvider, signOut
+} from "https://www.gstatic.com/firebasejs/13.5.1/firebase-auth.js";
+import {
+  getFirestore, collection, query, orderBy, limit, onSnapshot, doc, writeBatch,
+  arrayUnion, arrayRemove, serverTimestamp, deleteField, getDoc
+} from "https://www.gstatic.com/firebasejs/13.5.1/firebase-firestore.js";
+
+const app = initializeApp({
+  apiKey: "AIzaSyBp_UffEJEI-yzi2Wn42B1Gl3mPwZIbdhU",
+  authDomain: "intelektual.firebaseapp.com",
+  projectId: "intelektual",
+  storageBucket: "intelektual.firebasestorage.app",
+  messagingSenderId: "683649800603",
+  appId: "1:683649800603:web:9f61753bb9e044c78a293e"
+});
+const auth = getAuth(app);
+auth.languageCode = "cs";
+const db = getFirestore(app);
+const WORDS_DOC = doc(db, "verejne", "kopretina");
+
+const BUNDLED = [
+  "ŠATY","PRSA","KALHOTY","NŮŽKY","BRÝLE","DVEŘE","VRATA","KAMNA","HOUSLE","VARHANY",
+  "SÁNĚ","SÁŇKY","NOVINY","PRÁZDNINY","NAROZENINY","JMENINY","ZÁDA","ÚSTA","PLAVKY",
+  "TEPLÁKY","DŽÍNY","HODINY","JÁTRA","KLEŠTĚ","HRÁBĚ","JESLE","NOSÍTKA","VIDLE",
+  "KALHOTKY","TRENÝRKY","KRAŤASY","LEGÍNY","DĚJINY","DUDY","NECKY","SPODKY","PLÍCE",
+  "TĚSTOVINY","KROUPY","OTRUBY","PIŠKOTY","DROBNÉ","PENÍZE",
+  "TRICEPS","PŘÍŠTĚ","SEPTET","TERCET","STRIPTÉR","RESET"
+];
+const LETTERS = /^[A-ZÁČĎÉĚÍŇÓŘŠŤÚŮÝŽ]+$/;
+const norm = s => String(s).normalize("NFD").replace(/[\u0300-\u036f]/g, "").toUpperCase().trim();
+const clean = s => String(s || "").replace(/\s+/g, "").toLocaleUpperCase("cs-CZ").normalize("NFC");
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const $ = id => document.getElementById(id);
+const DAY1 = new Date(2026, 10, 28);
+
+// MARK: - Stav
+
+let navrhy = [];
+let schvalena = [];
+let unsub = [];
+let busy = false;
+let statusTimer = null;
+
+function status(kind, html, actions, keep) {
+  const el = $("status");
+  clearTimeout(statusTimer);
+  el.className = "status show " + kind;
+  el.innerHTML = html;
+  (actions || []).forEach(a => {
+    const b = document.createElement("button");
+    b.textContent = a.label;
+    b.onclick = a.run;
+    el.appendChild(document.createTextNode(" "));
+    el.appendChild(b);
+  });
+  if (!keep) statusTimer = setTimeout(() => { el.className = "status"; }, 8000);
+}
+
+function show(view) {
+  ["vLoading", "vLogin", "vVerify", "vDenied", "vApp"].forEach(v => $(v).classList.toggle("hidden", v !== view));
+  $("tabs").classList.toggle("hidden", view !== "vApp");
+}
+
+function setTab(name) {
+  ["Navrhy", "Slova", "Stat", "Hry", "Nast"].forEach(t => $("tab" + t).classList.toggle("hidden", t !== name));
+  document.querySelectorAll("nav.tabs button").forEach(b => b.classList.toggle("on", b.dataset.tab === name));
+  try { localStorage.setItem("centrum.tab", name); } catch (e) {}
+  window.scrollTo(0, 0);
+}
+document.querySelectorAll("nav.tabs button").forEach(b => b.onclick = () => setTab(b.dataset.tab));
+
+// MARK: - Přihlášení
+
+const errText = e => {
+  const c = e && e.code || "";
+  if (c.includes("invalid-credential") || c.includes("wrong-password") || c.includes("user-not-found")) return "Špatný e-mail nebo heslo.";
+  if (c.includes("email-already-in-use")) return "Účet s tímhle e-mailem už existuje. Přihlas se.";
+  if (c.includes("weak-password")) return "Heslo musí mít aspoň 6 znaků.";
+  if (c.includes("invalid-email")) return "Tohle nevypadá jako e-mail.";
+  if (c.includes("too-many-requests")) return "Moc pokusů. Zkus to za chvíli.";
+  if (c.includes("popup-closed") || c.includes("cancelled-popup")) return "Přihlášení přes Google bylo zrušeno.";
+  if (c.includes("popup-blocked")) return "Prohlížeč zablokoval okno Googlu. Použij e-mail a heslo.";
+  if (c.includes("network")) return "Bez připojení k internetu.";
+  if (c.includes("permission-denied")) return "Tenhle účet nemá oprávnění.";
+  return "Něco se nepovedlo (" + (c || (e && e.message) || "neznámá chyba") + ").";
+};
+const loginHint = (t, err) => { $("loginHint").textContent = t || ""; $("loginHint").classList.toggle("err", !!err); };
+
+$("btnLogin").onclick = async () => {
+  loginHint("");
+  try { await signInWithEmailAndPassword(auth, $("email").value.trim(), $("pass").value); }
+  catch (e) { loginHint(errText(e), true); }
+};
+$("pass").addEventListener("keydown", e => { if (e.key === "Enter") $("btnLogin").click(); });
+$("btnCreate").onclick = async () => {
+  loginHint("");
+  try {
+    const cred = await createUserWithEmailAndPassword(auth, $("email").value.trim(), $("pass").value);
+    await sendEmailVerification(cred.user);
+  } catch (e) { loginHint(errText(e), true); }
+};
+$("btnReset").onclick = async () => {
+  const m = $("email").value.trim();
+  if (!m) { loginHint("Nejdřív napiš svůj e-mail.", true); return; }
+  try { await sendPasswordResetEmail(auth, m); loginHint("Odkaz pro nové heslo je na cestě do schránky."); }
+  catch (e) { loginHint(errText(e), true); }
+};
+$("btnGoogle").onclick = async () => {
+  loginHint("");
+  try { await signInWithPopup(auth, new GoogleAuthProvider()); }
+  catch (e) { loginHint(errText(e), true); }
+};
+$("btnResend").onclick = async () => {
+  try { await sendEmailVerification(auth.currentUser); status("info", "Odkaz jsem poslal znovu."); }
+  catch (e) { status("bad", esc(errText(e))); }
+};
+$("btnVerified").onclick = async () => {
+  await auth.currentUser.reload();
+  await auth.currentUser.getIdToken(true);
+  enter(auth.currentUser);
+};
+document.querySelectorAll(".js-logout").forEach(b => b.onclick = () => signOut(auth));
+
+onAuthStateChanged(auth, user => {
+  unsub.forEach(f => f()); unsub = [];
+  if (!user) { show("vLogin"); return; }
+  enter(user);
+});
+
+async function enter(user) {
+  const pwd = user.providerData.some(p => p.providerId === "password") && !user.providerData.some(p => p.providerId === "google.com");
+  if (pwd && !user.emailVerified) {
+    $("verifyMail").textContent = user.email;
+    show("vVerify");
+    return;
+  }
+  show("vLoading");
+  try {
+    await getDoc(doc(db, "spravce", "pristup"));
+  } catch (e) {
+    if (e.code === "permission-denied") {
+      $("deniedMail").textContent = user.email || "";
+      show("vDenied");
+      return;
+    }
+  }
+  $("whoami").textContent = user.email || "";
+  show("vApp");
+  let tab = "Navrhy";
+  try { tab = localStorage.getItem("centrum.tab") || tab; } catch (e) {}
+  setTab(tab);
+  listen();
+}
+
+// MARK: - Data
+
+function listen() {
+  unsub.push(onSnapshot(query(collection(db, "navrhy"), orderBy("cas", "desc"), limit(1000)), snap => {
+    navrhy = snap.docs.map(d => Object.assign({ id: d.id }, d.data()));
+    renderNavrhy();
+    renderStat();
+  }, e => status("bad", "Návrhy nejdou načíst: " + esc(errText(e)), null, true)));
+  unsub.push(onSnapshot(WORDS_DOC, snap => {
+    const d = snap.exists() ? snap.data() : {};
+    schvalena = Array.isArray(d.doplnky) ? d.doplnky : [];
+    renderSlova();
+    renderNavrhy();
+  }, e => status("bad", "Slova nejdou načíst: " + esc(errText(e)), null, true)));
+}
+
+const when = ts => {
+  const d = ts && ts.toDate ? ts.toDate() : null;
+  if (!d) return "právě teď";
+  const s = (Date.now() - d.getTime()) / 1000;
+  if (s < 60) return "právě teď";
+  if (s < 3600) return "před " + Math.round(s / 60) + " min";
+  if (s < 86400) return "před " + Math.round(s / 3600) + " h";
+  return d.toLocaleDateString("cs-CZ", { day: "numeric", month: "numeric" }) + " " + d.toLocaleTimeString("cs-CZ", { hour: "2-digit", minute: "2-digit" });
+};
+const hadankaDate = n => {
+  const d = new Date(DAY1); d.setDate(d.getDate() + n - 1);
+  return d.toLocaleDateString("cs-CZ", { day: "numeric", month: "numeric" });
+};
+const known = w => schvalena.some(x => norm(x) === norm(w)) || BUNDLED.some(x => norm(x) === norm(w));
+
+function groups(list) {
+  const m = new Map();
+  for (const n of list) {
+    const k = n.slovo;
+    if (!m.has(k)) m.set(k, { slovo: k, items: [], hadanky: new Set(), last: null });
+    const g = m.get(k);
+    g.items.push(n);
+    g.hadanky.add(n.hadanka);
+    if (!g.last || (n.cas && g.last.cas && n.cas.toMillis() > g.last.cas.toMillis())) g.last = n;
+  }
+  return [...m.values()].sort((a, b) => b.items.length - a.items.length || ((b.last.cas?.toMillis() || 0) - (a.last.cas?.toMillis() || 0)));
+}
+
+function renderNavrhy() {
+  const pend = groups(navrhy.filter(n => !n.stav));
+  const done = groups(navrhy.filter(n => n.stav));
+  $("pendCount").textContent = pend.length ? "(" + pend.length + ")" : "";
+  $("badge").textContent = pend.length;
+  $("badge").classList.toggle("hidden", !pend.length);
+  $("pendEmpty").classList.toggle("hidden", pend.length > 0);
+  const box = $("pendList");
+  box.innerHTML = "";
+  for (const g of pend) {
+    const el = document.createElement("div");
+    el.className = "sugg";
+    const had = [...g.hadanky].sort((a, b) => a - b).map(n => "č. " + n + " (" + hadankaDate(n) + ")").join(", ");
+    const dup = known(g.slovo) ? ' · <span class="warn">už je mezi slovy</span>' : "";
+    el.innerHTML =
+      '<div class="top"><span class="w">' + esc(g.slovo) + '</span><span class="n">' + g.items.length + "× navrženo</span></div>" +
+      '<div class="meta">Kopretina ' + esc(had) + " · " + esc(when(g.last.cas)) + dup +
+      '<br><a href="https://prirucka.ujc.cas.cz/?slovo=' + encodeURIComponent(g.slovo.toLocaleLowerCase("cs-CZ")) + '" target="_blank" rel="noopener">Ověřit v Internetové jazykové příručce ↗</a></div>' +
+      '<input class="field fix" type="text" autocomplete="off" autocorrect="off" autocapitalize="characters" spellcheck="false" maxlength="25" value="' + esc(g.slovo) + '">' +
+      '<div class="hint fixHint">Doplň háčky a čárky, ať se slovo ve hře ukáže správně.</div>' +
+      '<div class="acts"><button class="yes">Schválit</button><button class="no">Zamítnout</button></div>';
+    const inp = el.querySelector(".fix"), hint = el.querySelector(".fixHint"), yes = el.querySelector(".yes");
+    const check = () => {
+      const w = clean(inp.value);
+      let p = null;
+      if (!LETTERS.test(w)) p = "Jen písmena, bez mezer a znaků.";
+      else if (norm(w) !== norm(g.slovo)) p = "Můžeš jen doplnit háčky a čárky, písmena musí zůstat " + g.slovo + ".";
+      hint.textContent = p || (w === g.slovo && /^[A-Z]+$/.test(w) ? "Doplň háčky a čárky, ať se slovo ve hře ukáže správně." : "Ve hře se ukáže jako " + w + ".");
+      hint.classList.toggle("err", !!p);
+      yes.disabled = !!p;
+      return p ? null : w;
+    };
+    inp.addEventListener("input", check);
+    check();
+    yes.onclick = () => { const w = check(); if (w) decide(g, true, w); };
+    el.querySelector(".no").onclick = () => decide(g, false);
+    box.appendChild(el);
+  }
+  $("doneCount").textContent = done.length;
+  const ul = $("doneList");
+  ul.innerHTML = "";
+  for (const g of done.slice(0, 80)) {
+    const st = g.items[0].stav;
+    const li = document.createElement("li");
+    li.innerHTML = '<span><span class="w">' + esc(g.items[0].schvaleno || g.slovo) + '</span><span class="tag ' + (st === "schvaleno" ? "ok" : "bad") + '">' +
+      (st === "schvaleno" ? "schváleno" : "zamítnuto") + " · " + g.items.length + "×</span></span>";
+    const b = document.createElement("button");
+    b.className = "del";
+    b.textContent = "Vrátit";
+    b.onclick = () => undo(g);
+    li.appendChild(b);
+    ul.appendChild(li);
+  }
+}
+
+function renderSlova() {
+  const ul = $("wordList");
+  ul.innerHTML = "";
+  $("wordCount").textContent = "(" + schvalena.length + ")";
+  $("wordEmpty").classList.toggle("hidden", schvalena.length > 0);
+  schvalena.slice().reverse().forEach(w => {
+    const li = document.createElement("li");
+    li.innerHTML = '<span class="w">' + esc(w) + "</span>";
+    const del = document.createElement("button");
+    del.className = "del";
+    del.textContent = "Odebrat";
+    let armed = null;
+    del.onclick = () => {
+      if (!armed) {
+        del.classList.add("armed"); del.textContent = "Opravdu?";
+        armed = setTimeout(() => { del.classList.remove("armed"); del.textContent = "Odebrat"; armed = null; }, 3000);
+        return;
+      }
+      clearTimeout(armed);
+      removeWord(w);
+    };
+    li.appendChild(del);
+    ul.appendChild(li);
+  });
+  validateNew();
+}
+
+function renderStat() {
+  const now = Date.now();
+  const start = new Date(); start.setHours(0, 0, 0, 0);
+  const ms = n => n.cas && n.cas.toMillis ? n.cas.toMillis() : now;
+  $("sToday").textContent = navrhy.filter(n => ms(n) >= start.getTime()).length;
+  $("sWeek").textContent = navrhy.filter(n => ms(n) >= now - 7 * 86400000).length;
+  $("sAll").textContent = navrhy.length;
+  $("sPend").textContent = groups(navrhy.filter(n => !n.stav)).length;
+  $("sOk").textContent = groups(navrhy.filter(n => n.stav === "schvaleno")).length;
+  $("sNo").textContent = groups(navrhy.filter(n => n.stav === "zamitnuto")).length;
+  const top = groups(navrhy).slice(0, 10);
+  const max = top.length ? top[0].items.length : 1;
+  $("topBars").innerHTML = top.map(g =>
+    '<div class="bar"><span class="l">' + esc(g.slovo) + '</span><span class="t"><i style="width:' + Math.max(4, g.items.length / max * 100) + '%"></i></span><span class="v">' + g.items.length + "</span></div>"
+  ).join("");
+  $("topEmpty").classList.toggle("hidden", top.length > 0);
+}
+
+// MARK: - Schvalování
+
+async function decide(g, ok, slovo) {
+  if (busy) return;
+  busy = true;
+  const w = slovo || g.slovo;
+  try {
+    const b = writeBatch(db);
+    if (ok) b.set(WORDS_DOC, { doplnky: arrayUnion(w), zmeneno: serverTimestamp() }, { merge: true });
+    g.items.forEach(n => b.update(doc(db, "navrhy", n.id), ok ? { stav: "schvaleno", schvaleno: w, vyrizeno: serverTimestamp() } : { stav: "zamitnuto", vyrizeno: serverTimestamp() }));
+    await b.commit();
+    status(ok ? "ok" : "info", "<b>" + esc(w) + "</b> " + (ok ? "schváleno. Ve verzi 1.5 a novější platí hned." : "zamítnuto."), [{ label: "Vrátit", run: () => undo(g) }]);
+    if (ok) ghSync(list => list.some(x => norm(x) === norm(w)) ? list : list.concat([w]), "Kopretina: doplněno slovo " + w);
+  } catch (e) {
+    status("bad", esc(errText(e)), null, true);
+  } finally { busy = false; }
+}
+
+async function undo(g) {
+  if (busy) return;
+  busy = true;
+  try {
+    const wasOk = g.items.some(n => n.stav === "schvaleno") || !g.items[0].stav;
+    const b = writeBatch(db);
+    if (wasOk) {
+      const remove = schvalena.filter(x => norm(x) === norm(g.slovo));
+      if (remove.length) b.set(WORDS_DOC, { doplnky: arrayRemove(...remove), zmeneno: serverTimestamp() }, { merge: true });
+    }
+    g.items.forEach(n => b.update(doc(db, "navrhy", n.id), { stav: deleteField(), schvaleno: deleteField(), vyrizeno: deleteField() }));
+    await b.commit();
+    status("info", "<b>" + esc(g.slovo) + "</b> je zpátky mezi návrhy.");
+    if (wasOk) ghSync(list => list.filter(x => norm(x) !== norm(g.slovo)), "Kopretina: odebráno slovo " + g.slovo);
+  } catch (e) {
+    status("bad", esc(errText(e)), null, true);
+  } finally { busy = false; }
+}
+
+function problem(word) {
+  if (!word) return null;
+  if (!LETTERS.test(word)) return "Jen písmena, bez mezer, číslic a znaků.";
+  if (norm(word).length < 4) return "Slovo musí mít aspoň 4 písmena.";
+  if (word.length > 20) return "Slovo je moc dlouhé.";
+  if (schvalena.some(w => norm(w) === norm(word))) return "Tohle slovo už je schválené.";
+  if (BUNDLED.some(w => norm(w) === norm(word))) return "Tohle slovo už je přímo v aplikaci.";
+  return null;
+}
+function validateNew() {
+  const w = clean($("newWord").value);
+  const p = problem(w);
+  $("newHint").textContent = p || "Platí pro všechny dny, kdy se dá v Kopretině složit.";
+  $("newHint").classList.toggle("err", !!p);
+  $("btnAdd").disabled = !w || !!p || busy;
+  return p ? null : w;
+}
+$("newWord").addEventListener("input", validateNew);
+$("newWord").addEventListener("keydown", e => { if (e.key === "Enter") { e.preventDefault(); $("btnAdd").click(); } });
+$("btnAdd").onclick = async () => {
+  const w = validateNew();
+  if (!w || busy) return;
+  busy = true;
+  try {
+    const b = writeBatch(db);
+    b.set(WORDS_DOC, { doplnky: arrayUnion(w), zmeneno: serverTimestamp() }, { merge: true });
+    navrhy.filter(n => !n.stav && norm(n.slovo) === norm(w)).forEach(n => b.update(doc(db, "navrhy", n.id), { stav: "schvaleno", vyrizeno: serverTimestamp() }));
+    await b.commit();
+    $("newWord").value = "";
+    status("ok", "<b>" + esc(w) + "</b> přidáno.", [{ label: "Vrátit", run: () => removeWord(w) }]);
+    ghSync(list => list.some(x => norm(x) === norm(w)) ? list : list.concat([w]), "Kopretina: doplněno slovo " + w);
+  } catch (e) { status("bad", esc(errText(e)), null, true); }
+  finally { busy = false; validateNew(); }
+};
+async function removeWord(w) {
+  if (busy) return;
+  busy = true;
+  try {
+    const b = writeBatch(db);
+    b.set(WORDS_DOC, { doplnky: arrayRemove(w), zmeneno: serverTimestamp() }, { merge: true });
+    await b.commit();
+    status("info", "<b>" + esc(w) + "</b> odebráno.");
+    ghSync(list => list.filter(x => norm(x) !== norm(w)), "Kopretina: odebráno slovo " + w);
+  } catch (e) { status("bad", esc(errText(e)), null, true); }
+  finally { busy = false; }
+}
+
+// MARK: - obsah.json na GitHubu
+
+const GH = {
+  repo: "HFNK1/HFNK1.github.io", path: "intelektual/obsah.json", branch: "main", key: "kopretinaDoplnky",
+  author: { name: "HefDev", email: "hefdev@icloud.com" },
+  token() { try { return localStorage.getItem("sprava.token") || ""; } catch (e) { return ""; } },
+  setToken(v) { try { localStorage.setItem("sprava.token", v); } catch (e) {} },
+  clear() { try { localStorage.removeItem("sprava.token"); } catch (e) {} },
+  on() { try { return localStorage.getItem("centrum.syncGh") !== "0"; } catch (e) { return true; } },
+  setOn(v) { try { localStorage.setItem("centrum.syncGh", v ? "1" : "0"); } catch (e) {} },
+  parseToken(raw) {
+    const m = String(raw || "").replace(/[\u200b-\u200d\u2060\ufeff\s]/g, "").match(/github_pat_[A-Za-z0-9_]{20,}|gh[pousr]_[A-Za-z0-9]{20,}/);
+    return m ? m[0] : null;
+  },
+  b64ToText(b64) {
+    const bin = atob(String(b64).replace(/\s/g, ""));
+    const bytes = new Uint8Array(bin.length);
+    for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+    return new TextDecoder("utf-8", { fatal: true }).decode(bytes);
+  },
+  textToB64(text) {
+    const bytes = new TextEncoder().encode(text);
+    let bin = "";
+    for (let i = 0; i < bytes.length; i += 0x8000) bin += String.fromCharCode.apply(null, bytes.subarray(i, i + 0x8000));
+    return btoa(bin);
+  },
+  splice(text, arrayJson) {
+    const m = /"kopretinaDoplnky"\s*:\s*\[/.exec(text);
+    if (!m) return null;
+    const start = m.index + m[0].length - 1;
+    let i = start + 1, inStr = false;
+    for (; i < text.length; i++) {
+      const c = text[i];
+      if (inStr) { if (c === "\\") i++; else if (c === '"') inStr = false; }
+      else if (c === '"') inStr = true;
+      else if (c === "[" || c === "{") return null;
+      else if (c === "]") break;
+    }
+    if (i >= text.length) return null;
+    return text.slice(0, start) + arrayJson + text.slice(i + 1);
+  },
+  async api(method, body) {
+    const t = GH.token();
+    if (!/^[\x21-\x7e]+$/.test(t)) throw Object.assign(new Error("Token pro GitHub chybí nebo je neplatný."), { status: 401 });
+    const url = "https://api.github.com/repos/" + GH.repo + "/contents/" + GH.path + (method === "GET" ? "?ref=" + GH.branch : "");
+    const r = await fetch(url, {
+      method, cache: "no-store",
+      headers: Object.assign({ "Authorization": "Bearer " + t, "Accept": "application/vnd.github+json", "X-GitHub-Api-Version": "2022-11-28" }, body ? { "Content-Type": "application/json" } : {}),
+      body: body ? JSON.stringify(body) : undefined
+    });
+    if (r.ok) return r.json();
+    if (r.status === 401) throw Object.assign(new Error("Token pro GitHub neplatí nebo vypršel."), { status: 401 });
+    if (r.status === 409 || r.status === 422) throw Object.assign(new Error("Soubor se mezitím změnil."), { status: 409 });
+    throw Object.assign(new Error("GitHub odpověděl chybou " + r.status + "."), { status: r.status });
+  },
+  async commit(change, message) {
+    for (let attempt = 0; attempt < 3; attempt++) {
+      const j = await GH.api("GET");
+      const text = GH.b64ToText(j.content);
+      const obj = JSON.parse(text);
+      const list = Array.isArray(obj[GH.key]) ? obj[GH.key] : [];
+      const next = change(list.slice());
+      if (JSON.stringify(next) === JSON.stringify(list)) return;
+      if (next.some(w => typeof w !== "string" || !LETTERS.test(w) || norm(w).length < 4)) throw new Error("Kontrola neprošla, obsah.json neměním.");
+      let out = GH.splice(text, JSON.stringify(next));
+      if (out === null) { obj[GH.key] = next; out = JSON.stringify(obj) + (/\n$/.test(text) ? "\n" : ""); }
+      const back = JSON.parse(out);
+      for (const k of Object.keys(obj)) if (k !== GH.key && JSON.stringify(back[k]) !== JSON.stringify(obj[k])) throw new Error("Kontrola neprošla, obsah.json neměním.");
+      if (out.length < text.length * 0.9) throw new Error("Kontrola neprošla, obsah.json neměním.");
+      try {
+        await GH.api("PUT", { message, content: GH.textToB64(out), sha: j.sha, branch: GH.branch, committer: GH.author, author: GH.author });
+        return;
+      } catch (e) { if (e.status === 409 && attempt < 2) continue; throw e; }
+    }
+  }
+};
+
+async function ghSync(change, message) {
+  if (!GH.on() || !GH.token()) return;
+  try {
+    await GH.commit(change, message);
+    status("ok", "Uloženo i do obsah.json pro starší verze aplikace.");
+  } catch (e) {
+    status("bad", "Do obsah.json se zapsat nepodařilo: " + esc(e.message) + " Ve verzi 1.5 a novější změna platí.", null, true);
+  }
+  renderGh();
+}
+
+function renderGh() {
+  const has = !!GH.token();
+  $("syncGh").checked = GH.on();
+  $("ghSetup").classList.toggle("hidden", has || !GH.on());
+  $("btnGhForget").classList.toggle("hidden", !has);
+  $("ghState").textContent = !GH.on() ? "Zápis do obsah.json je vypnutý." : has ? "Token je uložený v tomhle zařízení." : "Pro zápis je potřeba token GitHubu (stejný jako ve Správě slov).";
+}
+$("syncGh").onchange = () => { GH.setOn($("syncGh").checked); renderGh(); };
+$("btnGhSave").onclick = () => {
+  const t = GH.parseToken($("ghToken").value);
+  if (!t) { $("ghState").textContent = "Tohle nevypadá jako token GitHubu."; return; }
+  GH.setToken(t); $("ghToken").value = ""; renderGh();
+};
+$("btnGhForget").onclick = () => { GH.clear(); renderGh(); };
+
+// MARK: - Start
+
+$("logo").src = $("touchIcon").href;
+{ const l = document.createElement("link"); l.rel = "icon"; l.href = $("touchIcon").href; document.head.appendChild(l); }
+$("bundled").textContent = BUNDLED.join(", ");
+$("bundledCount").textContent = BUNDLED.length;
+renderGh();
+</script>
+</body>
+</html>
