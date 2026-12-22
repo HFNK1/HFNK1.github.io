@@ -1,0 +1,38 @@
+/* Ikonky her přesně podle aplikace (GameGlyph.swift, HubGlyph.swift). */
+(function () {
+  var a = 'stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round"', s = "", r, c;
+  var G = {};
+  G.ctverice = '<g ' + a + ' stroke-width="1.9"><rect x="3" y="3" width="7.5" height="7.5" rx="2"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="2"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="2"/><rect x="-3.75" y="-3.75" width="7.5" height="7.5" rx="2" fill="currentColor" transform="translate(17.25 5.75) rotate(12)"/></g>';
+  for (r = 0; r < 5; r++) for (c = 0; c < 5; c++) s += '<rect x="' + (1.6 + c * 4.3).toFixed(1) + '" y="' + (1.6 + r * 4.3).toFixed(1) + '" width="3.6" height="3.6" rx=".9" fill="currentColor"' + (r ? ' opacity=".35"' : '') + '/>';
+  G.petka = s; s = "";
+  for (r = 0; r < 6; r++) s += '<ellipse cy="-6.8" rx="2.6" ry="3.6" transform="translate(12 12) rotate(' + r * 60 + ')"/>';
+  G.kopretina = '<g ' + a + ' stroke-width="1.7">' + s + '</g><circle cx="12" cy="12" r="3.1" fill="currentColor"/>'; s = "";
+  for (r = 0; r < 9; r++) s += '<circle cx="' + (5 + r % 3 * 7) + '" cy="' + (5 + Math.floor(r / 3) * 7) + '" r="2" fill="currentColor"/>';
+  G.vlakna = '<path ' + a + ' stroke-width="2.2" d="M5 19V5h7v14h7V5"/>' + s;
+  G.odhad = '<path ' + a + ' stroke-width="2" d="M3 17a9 9 0 0 1 18 0"/><path ' + a + ' stroke-width="2.5" d="M12 17l4.2-5.4"/><circle cx="12" cy="17" r="2.1" fill="currentColor"/>';
+  G.vicmin = '<path ' + a + ' stroke-width="2.4" d="M7.5 20V4M3 8.5L7.5 4 12 8.5M16.5 4v16M12 15.5l4.5 4.5 4.5-4.5"/>';
+  G.mapa = '<polygon fill="currentColor" points="9.9,6.65 10.46,6.65 10.39,5.98 10.99,5.88 11.4,6.17 11.68,7.06 11.96,6.94 13.1,7.24 13.28,7.57 13.68,7.56 13.72,7.93 14.85,7.73 15.16,8.11 14.42,8.93 14.89,9.12 15.92,10.51 16.44,10.04 17.08,9.87 16.68,8.79 17.64,9.07 18.43,9.77 19.33,9.41 19.46,9.88 18.92,10.21 19.08,10.44 19.41,10.49 19.76,11.11 20.39,10.96 20.29,10.74 21.24,11.44 22.06,11.42 22.3,12.42 22.87,12.68 23,13.45 22.03,13.6 21.54,14.3 20.72,14.85 20.53,15.79 20.07,15.92 19.4,16.71 18.77,16.97 17.57,16.73 16.85,18.01 16.61,17.44 15.97,17.36 15.46,17 14.94,17.39 14.06,17.32 13.18,16.66 12.73,16.74 11.41,16.09 10.99,16.34 10.96,16.06 10.46,15.98 10.37,17.13 9.87,17.15 9.46,18.16 8.76,17.82 8.29,18.26 7.4,18.03 7.24,17.53 6.66,17.2 5.99,16.29 5.39,16.23 4.01,14.53 3.29,14.35 2.85,13.85 2.37,12.64 2,12.27 2.44,11.42 1.55,10.75 1,9.39 1.31,9.45 1.73,10.17 1.85,9.67 2.42,9.02 3.42,8.74 3.85,8.94 4.04,8.5 4.53,8.47 5.21,7.81 5.47,7.97 5.82,7.41 6.72,7.33 6.91,7.04 8.4,6.54 8.5,6.33 8.04,6.03 8.2,5.75 8.83,5.74 9.14,6.06 9.05,6.37 9.31,6.33 9.26,6.72 9.73,6.89"/><g transform="translate(12.4 14)"><path d="M0 0S-3.6-3.8-3.6-6.2a3.6 3.6 0 0 1 7.2 0C3.6-3.8 0 0 0 0Z" fill="var(--papir-ik,#BFE29A)" stroke="currentColor" stroke-width=".9"/><circle cy="-6.2" r="1.3" fill="currentColor"/></g>';
+  var L = 'stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"';
+  G.pohar = '<g ' + a + ' stroke-width="1.9"><path d="M6.5 3h11v5.5a5.5 5.5 0 0 1-11 0ZM6.5 4.8H3.6v1.4q0 3.6 3.7 4M17.5 4.8h2.9v1.4q0 3.6-3.7 4M12 14v3.5M8 21h8M9.5 21l.6-3.5h3.8l.6 3.5"/><path stroke-width="1.6" d="M10.9 6.3l1.3-1v4.5"/></g>';
+  G.zarovka = '<path fill="currentColor" d="M12 2a7 7 0 0 0-4.2 12.6c.8.6 1.2 1.3 1.2 2.1v.3h6v-.3c0-.8.4-1.5 1.2-2.1A7 7 0 0 0 12 2ZM9.5 18.5h5v1a2.5 2.5 0 0 1-5 0Z"/>';
+  G.lide = '<g fill="currentColor"><circle cx="8.5" cy="8" r="3.4"/><path d="M2 19c0-3.6 2.9-5.8 6.5-5.8S15 15.400 15 19Z"/><circle cx="16.500" cy="8.800" r="2.700"/><path d="M16.800 19c0-2.300-.7-4-1.900-5.300 3.700-.9 7.100 1.300 7.100 5.300Z"/></g>';
+  G.paleta = '<path ' + L + ' d="M12 3a9 9 0 1 0 0 18c1.500 0 2-1 1.600-2.200-.5-1.500.4-2.800 2-2.800H18a3 3 0 0 0 3-3.200C20.700 7 16.800 3 12 3Z"/><g fill="currentColor"><circle cx="7.500" cy="11.500" r="1.300"/><circle cx="10.500" cy="7.500" r="1.300"/><circle cx="15" cy="8" r="1.300"/></g>';
+  G.darek = '<path ' + L + ' d="M4 11h16v9H4zM3 7h18v4H3zM12 7v13M12 7S10.500 3 8 3a2 2 0 0 0 0 4ZM12 7s1.500-4 4-4a2 2 0 0 1 0 4Z"/>';
+  G.knihy = '<path ' + L + ' d="M4 4h4v16H4zM8 4h4v16H8zM13.200 5.200l3.800-1 3.900 14.600-3.800 1zM4 8h8"/>';
+  G.zpet = '<path ' + L + ' stroke-width="2.600" d="M15 5l-7 7 7 7"/>'; G.dal = '<path ' + L + ' stroke-width="2.600" d="M9 5l7 7-7 7"/>';
+  G.otaznik = '<circle ' + L + ' cx="12" cy="12" r="9"/><path ' + L + ' d="M9.500 9.500a2.500 2.500 0 1 1 3.600 2.300c-.8.400-1.100.9-1.100 1.700"/><circle cx="12" cy="16.700" r="1.200" fill="currentColor"/>';
+  G.hotovo = '<circle cx="12" cy="12" r="10" fill="currentColor"/><path d="M7.500 12.400l3 3 6-6.400" fill="none" stroke="#fff" stroke-width="2.300" stroke-linecap="round" stroke-linejoin="round"/>';
+  G.srdce = '<path fill="currentColor" d="M12 20.500S3 15.300 3 9a4.800 4.800 0 0 1 9-2.300A4.800 4.800 0 0 1 21 9c0 6.300-9 11.500-9 11.500Z"/>';
+  G.plamen = '<path fill="currentColor" d="M12.500 2c.6 3.700 6 5.700 6 11.500A6.500 6.500 0 0 1 12 20.500a6.500 6.500 0 0 1-6.500-6.700c0-2.800 1.500-4.600 2.800-6 .1 1.700.9 2.700 1.900 3C9.700 7.500 10.500 4 12.500 2Z"/>';
+  G.michat = '<path ' + L + ' d="M20 11a8 8 0 0 0-14.500-3.500L4 9M4 4v5h5M4 13a8 8 0 0 0 14.500 3.500L20 15M20 20v-5h-5"/>';
+  G.nahoru = '<path ' + L + ' stroke-width="2.600" d="M12 20V4M5 11l7-7 7 7"/>'; G.dolu = '<path ' + L + ' stroke-width="2.600" d="M12 4v16M5 13l7 7 7-7"/>';
+  G.sdilet = '<path ' + L + ' d="M12 15V3M8 6.500L12 3l4 3.500M7 10H5v11h14V10h-2"/>';
+  G.krizek = '<path ' + L + ' stroke-width="2.600" d="M6 6l12 12M18 6L6 18"/>';
+  G.obchod = '<path fill="currentColor" d="M16.370 12.600c-.02-2.330 1.900-3.450 1.990-3.500-1.080-1.590-2.770-1.800-3.370-1.830-1.430-.15-2.800.84-3.530.84-.73 0-1.850-.82-3.040-.8-1.560.02-3 .91-3.810 2.310-1.620 2.820-.41 7 1.170 9.290.77 1.120 1.690 2.380 2.890 2.330 1.160-.05 1.600-.75 3-.75s1.800.75 3.030.73c1.250-.02 2.040-1.140 2.810-2.270.88-1.300 1.250-2.560 1.270-2.620-.03-.01-2.420-.93-2.440-3.700ZM14.060 5.750c.64-.78 1.070-1.850.95-2.920-.92.04-2.030.61-2.690 1.390-.59.68-1.100 1.770-.97 2.820 1.030.08 2.070-.52 2.710-1.290Z"/>';
+  window.Ikona = function (k, t) { return '<svg class="ik' + (t ? " " + t : "") + '" viewBox="0 0 24 24" aria-hidden="true">' + (G[k] || "") + "</svg>"; };
+  var bryle = '<svg class="bryle" viewBox="0 0 600 214" aria-hidden="true"><g fill="var(--sklo,#FFFAED)" stroke="var(--obrouc,#1F2945)" stroke-width="21" stroke-linecap="round"><circle cx="174.500" cy="106.500" r="96"/><circle cx="424.500" cy="106.500" r="96"/><path fill="none" d="M272 76q27.500-24 55 0M82 84L12 58M517 84l71-26"/></g><g fill="var(--obrouc,#1F2945)"><circle cx="12" cy="58" r="12"/><circle cx="588" cy="58" r="12"/></g>';
+  [[174.5, ["#FFD166", "#7AD48A", "#6EC7FF", "#C49CFF"]], [424.5, ["#6EC7FF", "#C49CFF", "#FFD166", "#7AD48A"]]].forEach(function (l) { bryle += '<g class="cocka" style="transform-origin:' + l[0] + 'px 107.500px">'; l[1].forEach(function (b, i) { bryle += '<rect x="' + (l[0] + (i % 2 ? 28 : -28) - 22) + '" y="' + (107.5 + (i > 1 ? 28 : -28) - 22) + '" width="44" height="44" rx="10" fill="' + b + '"/>'; }); bryle += "</g>"; });
+  window.Bryle = bryle + "</svg>";
+  document.querySelectorAll("[data-ik]").forEach(function (e) { e.innerHTML = Ikona(e.dataset.ik) + e.innerHTML; });
+  document.querySelectorAll("[data-bryle]").forEach(function (e) { e.innerHTML = Bryle; });
+})();
